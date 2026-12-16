@@ -1,18 +1,18 @@
 window.BIGODE_OFFERS = {
-  "updatedAt": "2026-12-15T22:17:38-03:00",
+  "updatedAt": "2026-12-16T09:34:15-03:00",
   "markets": {
     "mercado": [
       {
         "source": "Mercado Livre",
         "category": "smartwatch",
         "title": "Samsung Smartwatch Galaxy Fit3 Prata",
-        "price": "R$ 235,78",
+        "price": "R$ 235,77",
         "originalPrice": "R$ 499,00",
         "discount": 53,
         "sales": "Mais vendido | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_735657-MLA74476572905_022024-V.webp",
         "url": "https://meli.la/2hirV1t",
-        "checkedAt": "2026-12-15T22:11:36-03:00",
+        "checkedAt": "2026-12-16T09:24:58-03:00",
         "niche": "eletronicos"
       },
       {
@@ -25,7 +25,7 @@ window.BIGODE_OFFERS = {
         "sales": "Samsung | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_967872-MLA87279987383_072025-V.webp",
         "url": "https://meli.la/1mBnoti",
-        "checkedAt": "2026-12-15T22:11:37-03:00",
+        "checkedAt": "2026-12-16T09:25:00-03:00",
         "niche": "eletronicos"
       },
       {
@@ -33,26 +33,26 @@ window.BIGODE_OFFERS = {
         "category": "fone de ouvido bluetooth",
         "niche": "eletronicos",
         "title": "Fone de Ouvido Soundcore by Anker P20i Bluetooth 5.3, 30h de Bateria",
-        "price": "R$ 153,90",
+        "price": "R$ 120,00",
         "originalPrice": "R$ 299,00",
-        "discount": 49,
+        "discount": 60,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-O.webp",
         "url": "https://meli.la/1FF9cNJ",
-        "checkedAt": "2026-12-15T22:11:38-03:00"
+        "checkedAt": "2026-12-16T09:25:01-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "smartwatch",
         "niche": "eletronicos",
         "title": "Relógio Inteligente Smartwatch GPS Amoled 3ATM Sport Preto",
-        "price": "R$ 315,25",
-        "originalPrice": "",
-        "discount": 0,
+        "price": "R$ 325,00",
+        "originalPrice": "R$ 799,00",
+        "discount": 59,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_984233-MLA105531058053_012026-O.webp",
         "url": "https://meli.la/1VkVuG4",
-        "checkedAt": "2026-12-15T22:11:40-03:00"
+        "checkedAt": "2026-12-16T09:25:03-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -65,7 +65,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_863194-MLA118534430667_092026-O.webp",
         "url": "https://meli.la/2dgi2fY",
-        "checkedAt": "2026-12-15T22:11:41-03:00"
+        "checkedAt": "2026-12-16T09:25:04-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -78,20 +78,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_889169-MLA96868779849_102025-O.webp",
         "url": "https://meli.la/1zyjXGE",
-        "checkedAt": "2026-12-15T22:11:43-03:00"
+        "checkedAt": "2026-12-16T09:25:06-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "tablet",
         "niche": "eletronicos",
         "title": "Tablet Samsung Galaxy Tab A11+ 128GB, 6GB RAM, Tela de 11\"",
-        "price": "R$ 1.799,00",
-        "originalPrice": "R$ 2.299,00",
-        "discount": 22,
+        "price": "R$ 1.661,00",
+        "originalPrice": "R$ 2.349,00",
+        "discount": 29,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_765444-MLA120009570640_112026-O.webp",
         "url": "https://meli.la/2BMkLSY",
-        "checkedAt": "2026-12-15T22:11:44-03:00"
+        "checkedAt": "2026-12-16T09:25:07-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -104,7 +104,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_719636-MLA99381510294_112025-O.webp",
         "url": "https://meli.la/33P5qze",
-        "checkedAt": "2026-12-15T22:11:46-03:00"
+        "checkedAt": "2026-12-16T09:25:09-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -117,20 +117,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_814549-MLA118334012041_092026-O.webp",
         "url": "https://meli.la/2oZp6f3",
-        "checkedAt": "2026-12-15T22:11:47-03:00"
+        "checkedAt": "2026-12-16T09:25:10-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "smart tv",
         "niche": "eletronicos",
         "title": "Smart TV 4K 50\" LG QNED Mini LED AI QNED70 2026",
-        "price": "R$ 2.499,00",
-        "originalPrice": "",
-        "discount": 0,
+        "price": "R$ 2.506,00",
+        "originalPrice": "R$ 3.099,00",
+        "discount": 19,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_952238-MLA115300753579_072026-O.webp",
         "url": "https://meli.la/29XTbnz",
-        "checkedAt": "2026-12-15T22:11:49-03:00"
+        "checkedAt": "2026-12-16T09:25:12-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -143,7 +143,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_723680-MLA121916642941_112026-O.webp",
         "url": "https://meli.la/2zSnQ9k",
-        "checkedAt": "2026-12-15T22:11:50-03:00"
+        "checkedAt": "2026-12-16T09:25:13-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -156,7 +156,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-O.webp",
         "url": "https://meli.la/2vxPJ8F",
-        "checkedAt": "2026-12-15T22:11:51-03:00"
+        "checkedAt": "2026-12-16T09:25:15-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -168,7 +168,7 @@ window.BIGODE_OFFERS = {
         "sales": "Microsoft | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_706410-MLA54692702580_032023-V.webp",
         "url": "https://meli.la/1KjqMLZ",
-        "checkedAt": "2026-12-15T22:11:53-03:00",
+        "checkedAt": "2026-12-16T09:25:16-03:00",
         "niche": "games"
       },
       {
@@ -176,13 +176,13 @@ window.BIGODE_OFFERS = {
         "category": "controle xbox",
         "niche": "games",
         "title": "Controle Sem Fio Sony DualSense PS5 Azul Claro",
-        "price": "R$ 459,00",
-        "originalPrice": "",
-        "discount": 0,
+        "price": "R$ 413,10",
+        "originalPrice": "R$ 459,00",
+        "discount": 10,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_891520-MLA97399587870_112025-O.webp",
         "url": "https://meli.la/1iq9Q1h",
-        "checkedAt": "2026-12-15T22:11:54-03:00"
+        "checkedAt": "2026-12-16T09:25:18-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -195,20 +195,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_762912-MLA105696431793_012026-O.webp",
         "url": "https://meli.la/1goBeV8",
-        "checkedAt": "2026-12-15T22:11:56-03:00"
+        "checkedAt": "2026-12-16T09:25:19-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "jogo playstation 5",
         "niche": "games",
         "title": "Console PlayStation 5 Slim com Disco + ASTRO BOT e Gran Turismo 7",
-        "price": "R$ 6.000,00",
+        "price": "R$ 6.348,00",
         "originalPrice": "",
         "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_756719-MLA92558518158_092025-O.webp",
         "url": "https://meli.la/1TiXooT",
-        "checkedAt": "2026-12-15T22:11:57-03:00"
+        "checkedAt": "2026-12-16T09:25:21-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -221,7 +221,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_698387-MLA112152526650_062026-O.webp",
         "url": "https://meli.la/2iX58Zr",
-        "checkedAt": "2026-12-15T22:11:59-03:00"
+        "checkedAt": "2026-12-16T09:25:22-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -234,7 +234,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_664235-MLA112022117474_062026-O.webp",
         "url": "https://meli.la/2gKLJDZ",
-        "checkedAt": "2026-12-15T22:12:00-03:00"
+        "checkedAt": "2026-12-16T09:25:24-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -247,7 +247,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-O.webp",
         "url": "https://meli.la/1b95Tus",
-        "checkedAt": "2026-12-15T22:12:02-03:00"
+        "checkedAt": "2026-12-16T09:25:26-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -260,20 +260,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_962495-MLA116220464242_092026-O.webp",
         "url": "https://meli.la/225LCQq",
-        "checkedAt": "2026-12-15T22:12:03-03:00"
+        "checkedAt": "2026-12-16T09:25:27-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "controle playstation",
         "niche": "games",
         "title": "Controle Sem Fio Sony PlayStation 5 DualSense Midnight Black",
-        "price": "R$ 452,00",
-        "originalPrice": "R$ 562,02",
-        "discount": 20,
+        "price": "R$ 359,91",
+        "originalPrice": "R$ 899,00",
+        "discount": 60,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-O.webp",
         "url": "https://meli.la/1uBT6Ws",
-        "checkedAt": "2026-12-15T22:12:04-03:00"
+        "checkedAt": "2026-12-16T09:25:29-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -286,7 +286,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-O.webp",
         "url": "https://meli.la/1Lau34G",
-        "checkedAt": "2026-12-15T22:12:06-03:00"
+        "checkedAt": "2026-12-16T09:25:30-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -299,7 +299,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-O.webp",
         "url": "https://meli.la/2QJX62n",
-        "checkedAt": "2026-12-15T22:12:07-03:00"
+        "checkedAt": "2026-12-16T09:25:32-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -312,7 +312,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-O.webp",
         "url": "https://meli.la/2kMXEYj",
-        "checkedAt": "2026-12-15T22:12:09-03:00"
+        "checkedAt": "2026-12-16T09:25:33-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -324,7 +324,7 @@ window.BIGODE_OFFERS = {
         "sales": "Nescafe | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_920452-MLA99875518403_112025-V.webp",
         "url": "https://meli.la/2f3BcFk",
-        "checkedAt": "2026-12-15T22:12:10-03:00",
+        "checkedAt": "2026-12-16T09:25:35-03:00",
         "niche": "casa"
       },
       {
@@ -337,7 +337,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_831652-MLA119453464213_102026-V.webp",
         "url": "https://meli.la/11HpkLG",
-        "checkedAt": "2026-12-15T22:12:12-03:00",
+        "checkedAt": "2026-12-16T09:25:36-03:00",
         "niche": "casa"
       },
       {
@@ -350,7 +350,7 @@ window.BIGODE_OFFERS = {
         "sales": "Papaiz | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_803233-MLA111146746461_052026-V.webp",
         "url": "https://meli.la/1PrSofS",
-        "checkedAt": "2026-12-15T22:12:13-03:00",
+        "checkedAt": "2026-12-16T09:25:38-03:00",
         "niche": "casa"
       },
       {
@@ -364,7 +364,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_733961-MLA115050784182_082026-O.webp",
         "url": "https://meli.la/1f49g5q",
-        "checkedAt": "2026-12-15T22:12:14-03:00"
+        "checkedAt": "2026-12-16T09:25:39-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -377,20 +377,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_846694-MLA120225355865_102026-O.webp",
         "url": "https://meli.la/127LVKk",
-        "checkedAt": "2026-12-15T22:12:16-03:00"
+        "checkedAt": "2026-12-16T09:25:41-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "liquidificador",
         "niche": "casa",
         "title": "Liquidificador Philco 1200W 3L 12 Velocidades PH900",
-        "price": "R$ 193,00",
-        "originalPrice": "",
-        "discount": 0,
+        "price": "R$ 157,95",
+        "originalPrice": "R$ 265,00",
+        "discount": 40,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_766837-MLA98259429221_112025-O.webp",
         "url": "https://meli.la/2MUVdtT",
-        "checkedAt": "2026-12-15T22:12:17-03:00"
+        "checkedAt": "2026-12-16T09:25:42-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -403,20 +403,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_748103-MLA99906601653_112025-O.webp",
         "url": "https://meli.la/2hdVxv8",
-        "checkedAt": "2026-12-15T22:12:19-03:00"
+        "checkedAt": "2026-12-16T09:25:43-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "fechadura digital",
         "niche": "casa",
         "title": "Fechadura Digital de Sobrepor Intelbras FR 101 Preta",
-        "price": "R$ 192,00",
+        "price": "R$ 256,00",
         "originalPrice": "R$ 309,90",
-        "discount": 38,
+        "discount": 17,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_916058-MLA109588424588_042026-O.webp",
         "url": "https://meli.la/2ysjiMD",
-        "checkedAt": "2026-12-15T22:12:20-03:00"
+        "checkedAt": "2026-12-16T09:25:45-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -429,20 +429,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_982900-MLA100082607605_122025-O.webp",
         "url": "https://meli.la/2bw85RN",
-        "checkedAt": "2026-12-15T22:12:22-03:00"
+        "checkedAt": "2026-12-16T09:25:47-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "air fryer",
         "niche": "casa",
         "title": "Air Fryer Oven Britânia 11L 8 Funções 1800W BAF11A",
-        "price": "R$ 329,00",
-        "originalPrice": "R$ 473,10",
-        "discount": 30,
+        "price": "R$ 453,09",
+        "originalPrice": "R$ 476,94",
+        "discount": 5,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_866410-MLA106357490185_022026-O.webp",
         "url": "https://meli.la/14bBjv2",
-        "checkedAt": "2026-12-15T22:12:23-03:00"
+        "checkedAt": "2026-12-16T09:25:48-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -455,7 +455,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_836493-MLA119919360079_102026-O.webp",
         "url": "https://meli.la/19yzknV",
-        "checkedAt": "2026-12-15T22:12:25-03:00"
+        "checkedAt": "2026-12-16T09:25:50-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -468,20 +468,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_881674-MLA106260237067_012026-O.webp",
         "url": "https://meli.la/2rwABPp",
-        "checkedAt": "2026-12-15T22:12:26-03:00"
+        "checkedAt": "2026-12-16T09:25:51-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "perfume masculino",
         "niche": "beleza",
         "title": "Perfume Floratta Flores Secretas 75ml O Boticário",
-        "price": "R$ 111,00",
-        "originalPrice": "R$ 174,90",
-        "discount": 37,
+        "price": "R$ 113,00",
+        "originalPrice": "",
+        "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_889465-MLA99767551238_122025-O.webp",
         "url": "https://meli.la/1VAp8Mb",
-        "checkedAt": "2026-12-15T22:12:28-03:00"
+        "checkedAt": "2026-12-16T09:25:53-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -494,59 +494,59 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_853204-MLB119940047190_112026-O.webp",
         "url": "https://meli.la/2iWHsrp",
-        "checkedAt": "2026-12-15T22:12:29-03:00"
+        "checkedAt": "2026-12-16T09:25:54-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "secador de cabelo",
         "niche": "beleza",
         "title": "Secador de Cabelos Philco PSC3500 4 em 1 Motor BLDC",
-        "price": "R$ 449,00",
-        "originalPrice": "R$ 649,00",
-        "discount": 31,
+        "price": "R$ 459,48",
+        "originalPrice": "R$ 799,90",
+        "discount": 43,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_875331-MLA117081876247_092026-O.webp",
         "url": "https://meli.la/1TFnBtC",
-        "checkedAt": "2026-12-15T22:12:31-03:00"
+        "checkedAt": "2026-12-16T09:25:56-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "prancha alisadora",
         "niche": "beleza",
         "title": "Chapinha Profissional Lizze Extreme 480",
-        "price": "R$ 379,05",
+        "price": "R$ 399,00",
         "originalPrice": "R$ 459,00",
-        "discount": 17,
+        "discount": 13,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_912494-MLA99992658679_112025-O.webp",
         "url": "https://meli.la/2GQsNkR",
-        "checkedAt": "2026-12-15T22:12:32-03:00"
+        "checkedAt": "2026-12-16T09:25:57-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "aparador de barba",
         "niche": "beleza",
         "title": "Aparelho de Depilação Gillette Venus Íntima",
-        "price": "R$ 48,12",
+        "price": "R$ 48,93",
         "originalPrice": "",
         "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_963728-MLA99930559657_112025-O.webp",
         "url": "https://meli.la/1Yrvtfd",
-        "checkedAt": "2026-12-15T22:12:33-03:00"
+        "checkedAt": "2026-12-16T09:25:59-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "hidratante corporal",
         "niche": "beleza",
         "title": "Loção Hidratante Corporal CeraVe 3 Ceramidas 473ml",
-        "price": "R$ 88,99",
-        "originalPrice": "",
-        "discount": 0,
+        "price": "R$ 92,99",
+        "originalPrice": "R$ 143,90",
+        "discount": 35,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_930930-MLA118355221530_102026-O.webp",
         "url": "https://meli.la/2ncCejh",
-        "checkedAt": "2026-12-15T22:12:35-03:00"
+        "checkedAt": "2026-12-16T09:26:01-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -559,33 +559,33 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_695558-MLA119937437423_102026-O.webp",
         "url": "https://meli.la/1nEaZaK",
-        "checkedAt": "2026-12-15T22:12:37-03:00"
+        "checkedAt": "2026-12-16T09:26:02-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "perfume masculino",
         "niche": "beleza",
         "title": "Body Splash Masculino Vibration 200ml Primacial",
-        "price": "R$ 66,40",
+        "price": "R$ 43,60",
         "originalPrice": "R$ 69,90",
-        "discount": 5,
+        "discount": 38,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_617155-MLA118231595864_102026-O.webp",
         "url": "https://meli.la/2jxH3oh",
-        "checkedAt": "2026-12-15T22:12:38-03:00"
+        "checkedAt": "2026-12-16T09:26:04-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "protetor solar",
         "niche": "beleza",
         "title": "Protetor Solar Antimanchas com Cor em Bastão FPS 90 Sallve",
-        "price": "R$ 59,13",
+        "price": "R$ 59,20",
         "originalPrice": "R$ 79,90",
         "discount": 26,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_690853-MLA99434991990_112025-O.webp",
         "url": "https://meli.la/2bE55vC",
-        "checkedAt": "2026-12-15T22:12:39-03:00"
+        "checkedAt": "2026-12-16T09:26:05-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -598,7 +598,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_655896-MLU72845973255_112023-O.webp",
         "url": "https://meli.la/1b1FsmD",
-        "checkedAt": "2026-12-15T22:12:41-03:00"
+        "checkedAt": "2026-12-16T09:26:07-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -611,7 +611,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_625242-MLA109735920377_032026-O.webp",
         "url": "https://meli.la/1k8ed1D",
-        "checkedAt": "2026-12-15T22:12:42-03:00"
+        "checkedAt": "2026-12-16T09:26:08-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -624,7 +624,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_999891-MLA99419559234_112025-O.webp",
         "url": "https://meli.la/1QLzfdZ",
-        "checkedAt": "2026-12-15T22:12:44-03:00"
+        "checkedAt": "2026-12-16T09:26:10-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -636,7 +636,7 @@ window.BIGODE_OFFERS = {
         "sales": "Puma | Frete gratis",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_952078-MLA106636612396_022026-V.webp",
         "url": "https://meli.la/2nn2Eod",
-        "checkedAt": "2026-12-15T22:12:45-03:00",
+        "checkedAt": "2026-12-16T09:26:11-03:00",
         "niche": "fitness"
       },
       {
@@ -649,20 +649,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-V.webp",
         "url": "https://meli.la/1jK7rjm",
-        "checkedAt": "2026-12-15T22:12:47-03:00",
+        "checkedAt": "2026-12-16T09:26:13-03:00",
         "niche": "fitness"
       },
       {
         "source": "Mercado Livre",
         "category": "whey protein",
         "title": "Super Whey Protein Refil 900g Max Titanium Morango",
-        "price": "R$ 77,90",
+        "price": "R$ 72,90",
         "originalPrice": "R$ 269,85",
-        "discount": 71,
+        "discount": 73,
         "sales": "Max Titanium",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_813467-MLA112393792119_052026-V.webp",
         "url": "https://meli.la/15HNwTZ",
-        "checkedAt": "2026-12-15T22:12:48-03:00",
+        "checkedAt": "2026-12-16T09:26:14-03:00",
         "niche": "fitness"
       },
       {
@@ -676,7 +676,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_664503-MLU79261871661_092024-O.webp",
         "url": "https://meli.la/2uCj66V",
-        "checkedAt": "2026-12-15T22:12:50-03:00"
+        "checkedAt": "2026-12-16T09:26:16-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -702,7 +702,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_604942-MLA118643998329_102026-O.webp",
         "url": "https://meli.la/1DpvSow",
-        "checkedAt": "2026-12-15T22:12:53-03:00"
+        "checkedAt": "2026-12-16T09:26:19-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -715,20 +715,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_611502-MLA119489351892_112026-O.webp",
         "url": "https://meli.la/2FT4YWW",
-        "checkedAt": "2026-12-15T22:12:54-03:00"
+        "checkedAt": "2026-12-16T09:26:21-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "whey protein",
         "niche": "fitness",
         "title": "Creatina Monohidratada 1kg 100% Pura Dark Lab",
-        "price": "R$ 68,99",
+        "price": "R$ 78,90",
         "originalPrice": "R$ 159,90",
-        "discount": 57,
+        "discount": 51,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-O.webp",
         "url": "https://meli.la/1vXKTqP",
-        "checkedAt": "2026-12-15T22:12:56-03:00"
+        "checkedAt": "2026-12-16T09:26:22-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -741,7 +741,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_707007-MLA99931804565_112025-O.webp",
         "url": "https://meli.la/22rToZJ",
-        "checkedAt": "2026-12-15T22:12:57-03:00"
+        "checkedAt": "2026-12-16T09:26:24-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -754,7 +754,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_843786-MLA99568269730_122025-O.webp",
         "url": "https://meli.la/2PquJCA",
-        "checkedAt": "2026-12-15T22:12:58-03:00"
+        "checkedAt": "2026-12-16T09:26:25-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -767,7 +767,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_726141-MLA110658004725_042026-O.webp",
         "url": "https://meli.la/2qTEbqW",
-        "checkedAt": "2026-12-15T22:13:00-03:00"
+        "checkedAt": "2026-12-16T09:26:27-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -780,7 +780,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_736679-MLA121751753241_112026-O.webp",
         "url": "https://meli.la/1HidgEw",
-        "checkedAt": "2026-12-15T22:13:01-03:00"
+        "checkedAt": "2026-12-16T09:26:28-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -792,7 +792,7 @@ window.BIGODE_OFFERS = {
         "sales": "Kit completo | Bivolt",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_835659-MLA116548375638_092026-V.webp",
         "url": "https://meli.la/1svnJEp",
-        "checkedAt": "2026-12-15T22:13:03-03:00",
+        "checkedAt": "2026-12-16T09:26:30-03:00",
         "niche": "ferramentas"
       },
       {
@@ -806,7 +806,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_876929-MLA101777298433_122025-O.webp",
         "url": "https://meli.la/2sprted",
-        "checkedAt": "2026-12-15T22:13:04-03:00"
+        "checkedAt": "2026-12-16T09:26:31-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -819,7 +819,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_712733-MLA119027723457_102026-O.webp",
         "url": "https://meli.la/2Lj7o1r",
-        "checkedAt": "2026-12-15T22:13:06-03:00"
+        "checkedAt": "2026-12-16T09:26:33-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -832,7 +832,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_842487-MLA120158163710_112026-O.webp",
         "url": "https://meli.la/2AQybWi",
-        "checkedAt": "2026-12-15T22:13:07-03:00"
+        "checkedAt": "2026-12-16T09:26:34-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -845,20 +845,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_933618-MLA113308998651_062026-O.webp",
         "url": "https://meli.la/2286Zgu",
-        "checkedAt": "2026-12-15T22:13:08-03:00"
+        "checkedAt": "2026-12-16T09:26:36-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "lavadora de alta pressao",
         "niche": "ferramentas",
         "title": "Adaptador de Soquete para Chave de Impacto 1/2 em Bits 1/4",
-        "price": "R$ 20,67",
-        "originalPrice": "",
-        "discount": 0,
+        "price": "R$ 21,80",
+        "originalPrice": "R$ 29,90",
+        "discount": 27,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_946931-MLA112216224006_062026-O.webp",
         "url": "https://meli.la/12GxBQL",
-        "checkedAt": "2026-12-15T22:13:10-03:00"
+        "checkedAt": "2026-12-16T09:26:37-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -871,7 +871,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_870161-MLA120459134357_102026-O.webp",
         "url": "https://meli.la/27jXff8",
-        "checkedAt": "2026-12-15T22:13:11-03:00"
+        "checkedAt": "2026-12-16T09:26:39-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -884,20 +884,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_902029-MLA115080685203_072026-O.webp",
         "url": "https://meli.la/2Rz4tzZ",
-        "checkedAt": "2026-12-15T22:13:13-03:00"
+        "checkedAt": "2026-12-16T09:26:40-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "compressor de ar portatil pneu",
         "niche": "ferramentas",
         "title": "Bomba Elétrica Portátil Digital para Encher Pneu",
-        "price": "R$ 137,74",
+        "price": "R$ 144,99",
         "originalPrice": "R$ 399,98",
-        "discount": 66,
+        "discount": 64,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-O.webp",
         "url": "https://meli.la/18hybpw",
-        "checkedAt": "2026-12-15T22:13:14-03:00"
+        "checkedAt": "2026-12-16T09:26:42-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -910,7 +910,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_863906-MLA110244293958_052026-O.webp",
         "url": "https://meli.la/1CaCiqe",
-        "checkedAt": "2026-12-15T22:13:16-03:00"
+        "checkedAt": "2026-12-16T09:26:43-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -923,7 +923,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_783016-MLA99454285438_112025-O.webp",
         "url": "https://meli.la/2av2tCa",
-        "checkedAt": "2026-12-15T22:13:17-03:00"
+        "checkedAt": "2026-12-16T09:26:45-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -936,7 +936,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_693251-MLA112453781702_062026-O.webp",
         "url": "https://meli.la/2JCWmsx",
-        "checkedAt": "2026-12-15T22:13:19-03:00"
+        "checkedAt": "2026-12-16T09:26:46-03:00"
       }
     ],
     "shopee": [
@@ -954,7 +954,7 @@ window.BIGODE_OFFERS = {
           "shopId": "987393610",
           "itemId": "23098440348"
         },
-        "checkedAt": "2026-12-15T22:11:35-03:00",
+        "checkedAt": "2026-12-16T09:24:58-03:00",
         "niche": "eletronicos"
       },
       {
@@ -971,7 +971,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,99",
         "originalPrice": "R$ 68,93",
         "discount": 71,
-        "checkedAt": "2026-12-15T22:11:36-03:00",
+        "checkedAt": "2026-12-16T09:24:59-03:00",
         "niche": "eletronicos"
       },
       {
@@ -988,7 +988,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 74,90",
         "originalPrice": "R$ 141,32",
         "discount": 47,
-        "checkedAt": "2026-12-15T22:11:37-03:00",
+        "checkedAt": "2026-12-16T09:25:00-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1005,7 +1005,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,30",
         "originalPrice": "R$ 32,17",
         "discount": 40,
-        "checkedAt": "2026-12-15T22:11:39-03:00",
+        "checkedAt": "2026-12-16T09:25:01-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1022,7 +1022,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,49",
         "originalPrice": "R$ 49,97",
         "discount": 63,
-        "checkedAt": "2026-12-15T22:11:40-03:00",
+        "checkedAt": "2026-12-16T09:25:03-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1039,7 +1039,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 49,99",
         "originalPrice": "R$ 89,27",
         "discount": 44,
-        "checkedAt": "2026-12-15T22:11:41-03:00",
+        "checkedAt": "2026-12-16T09:25:04-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1056,7 +1056,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,99",
         "originalPrice": "R$ 38,07",
         "discount": 58,
-        "checkedAt": "2026-12-15T22:11:43-03:00",
+        "checkedAt": "2026-12-16T09:25:05-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1073,7 +1073,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 31,97",
         "originalPrice": "R$ 168,26",
         "discount": 81,
-        "checkedAt": "2026-12-15T22:11:44-03:00",
+        "checkedAt": "2026-12-16T09:25:06-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1090,7 +1090,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 39,79",
         "originalPrice": "R$ 81,20",
         "discount": 51,
-        "checkedAt": "2026-12-15T22:11:45-03:00",
+        "checkedAt": "2026-12-16T09:25:07-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1124,7 +1124,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 31,96",
         "originalPrice": "R$ 62,67",
         "discount": 49,
-        "checkedAt": "2026-12-15T22:11:47-03:00",
+        "checkedAt": "2026-12-16T09:25:09-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1141,7 +1141,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 52,99",
         "originalPrice": "R$ 189,25",
         "discount": 72,
-        "checkedAt": "2026-12-15T22:11:49-03:00",
+        "checkedAt": "2026-12-16T09:25:10-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1158,7 +1158,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 14,97",
         "originalPrice": "R$ 27,72",
         "discount": 46,
-        "checkedAt": "2026-12-15T22:11:50-03:00",
+        "checkedAt": "2026-12-16T09:25:12-03:00",
         "niche": "games"
       },
       {
@@ -1175,7 +1175,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,88",
         "originalPrice": "R$ 29,97",
         "discount": 37,
-        "checkedAt": "2026-12-15T22:11:51-03:00",
+        "checkedAt": "2026-12-16T09:25:13-03:00",
         "niche": "games"
       },
       {
@@ -1192,7 +1192,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,89",
         "originalPrice": "R$ 41,78",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:11:52-03:00",
+        "checkedAt": "2026-12-16T09:25:14-03:00",
         "niche": "games"
       },
       {
@@ -1209,7 +1209,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 60,98",
         "originalPrice": "R$ 110,87",
         "discount": 45,
-        "checkedAt": "2026-12-15T22:11:53-03:00",
+        "checkedAt": "2026-12-16T09:25:15-03:00",
         "niche": "games"
       },
       {
@@ -1226,7 +1226,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,56",
         "originalPrice": "R$ 39,92",
         "discount": 51,
-        "checkedAt": "2026-12-15T22:11:54-03:00",
+        "checkedAt": "2026-12-16T09:25:16-03:00",
         "niche": "games"
       },
       {
@@ -1243,7 +1243,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,90",
         "originalPrice": "R$ 32,03",
         "discount": 41,
-        "checkedAt": "2026-12-15T22:11:55-03:00",
+        "checkedAt": "2026-12-16T09:25:17-03:00",
         "niche": "games"
       },
       {
@@ -1277,7 +1277,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 70,99",
         "originalPrice": "R$ 139,20",
         "discount": 49,
-        "checkedAt": "2026-12-15T22:11:58-03:00",
+        "checkedAt": "2026-12-16T09:25:19-03:00",
         "niche": "games"
       },
       {
@@ -1294,7 +1294,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,99",
         "originalPrice": "R$ 80,73",
         "discount": 74,
-        "checkedAt": "2026-12-15T22:11:59-03:00",
+        "checkedAt": "2026-12-16T09:25:21-03:00",
         "niche": "games"
       },
       {
@@ -1311,7 +1311,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,89",
         "originalPrice": "R$ 36,11",
         "discount": 56,
-        "checkedAt": "2026-12-15T22:12:01-03:00",
+        "checkedAt": "2026-12-16T09:25:22-03:00",
         "niche": "games"
       },
       {
@@ -1328,7 +1328,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 98,99",
         "originalPrice": "",
         "discount": 0,
-        "checkedAt": "2026-12-15T22:12:02-03:00",
+        "checkedAt": "2026-12-16T09:25:23-03:00",
         "niche": "games"
       },
       {
@@ -1345,7 +1345,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 62,53",
         "originalPrice": "R$ 99,25",
         "discount": 37,
-        "checkedAt": "2026-12-15T22:12:03-03:00",
+        "checkedAt": "2026-12-16T09:25:24-03:00",
         "niche": "games"
       },
       {
@@ -1362,7 +1362,7 @@ window.BIGODE_OFFERS = {
           "shopId": "771750144",
           "itemId": "21797631048"
         },
-        "checkedAt": "2026-12-15T22:12:04-03:00",
+        "checkedAt": "2026-12-16T09:25:25-03:00",
         "niche": "casa"
       },
       {
@@ -1379,7 +1379,7 @@ window.BIGODE_OFFERS = {
           "shopId": "1108921660",
           "itemId": "22192647025"
         },
-        "checkedAt": "2026-12-15T22:12:05-03:00",
+        "checkedAt": "2026-12-16T09:25:26-03:00",
         "niche": "casa"
       },
       {
@@ -1396,7 +1396,7 @@ window.BIGODE_OFFERS = {
           "shopId": "1023760886",
           "itemId": "22996121313"
         },
-        "checkedAt": "2026-12-15T22:12:06-03:00",
+        "checkedAt": "2026-12-16T09:25:27-03:00",
         "niche": "casa"
       },
       {
@@ -1413,7 +1413,7 @@ window.BIGODE_OFFERS = {
           "shopId": "629805123",
           "itemId": "22099046331"
         },
-        "checkedAt": "2026-12-15T22:12:08-03:00",
+        "checkedAt": "2026-12-16T09:25:29-03:00",
         "niche": "casa"
       },
       {
@@ -1427,10 +1427,10 @@ window.BIGODE_OFFERS = {
           "shopId": "1619145136",
           "itemId": "23595031567"
         },
-        "price": "R$ 49,90",
-        "originalPrice": "R$ 99,80",
+        "price": "R$ 49,99",
+        "originalPrice": "R$ 99,98",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:12:09-03:00",
+        "checkedAt": "2026-12-16T09:25:30-03:00",
         "niche": "casa"
       },
       {
@@ -1447,7 +1447,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 14,89",
         "originalPrice": "R$ 49,63",
         "discount": 70,
-        "checkedAt": "2026-12-15T22:12:10-03:00",
+        "checkedAt": "2026-12-16T09:25:31-03:00",
         "niche": "casa"
       },
       {
@@ -1464,7 +1464,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,89",
         "originalPrice": "R$ 45,20",
         "discount": 56,
-        "checkedAt": "2026-12-15T22:12:11-03:00",
+        "checkedAt": "2026-12-16T09:25:32-03:00",
         "niche": "casa"
       },
       {
@@ -1481,7 +1481,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 99,90",
         "originalPrice": "R$ 120,36",
         "discount": 17,
-        "checkedAt": "2026-12-15T22:12:12-03:00",
+        "checkedAt": "2026-12-16T09:25:33-03:00",
         "niche": "casa"
       },
       {
@@ -1498,7 +1498,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 13,89",
         "originalPrice": "R$ 15,97",
         "discount": 13,
-        "checkedAt": "2026-12-15T22:12:14-03:00",
+        "checkedAt": "2026-12-16T09:25:34-03:00",
         "niche": "casa"
       },
       {
@@ -1515,7 +1515,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 44,99",
         "originalPrice": "R$ 99,98",
         "discount": 55,
-        "checkedAt": "2026-12-15T22:12:15-03:00",
+        "checkedAt": "2026-12-16T09:25:35-03:00",
         "niche": "casa"
       },
       {
@@ -1532,7 +1532,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 34,98",
         "originalPrice": "R$ 68,59",
         "discount": 49,
-        "checkedAt": "2026-12-15T22:12:16-03:00",
+        "checkedAt": "2026-12-16T09:25:36-03:00",
         "niche": "casa"
       },
       {
@@ -1549,7 +1549,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 199,99",
         "originalPrice": "R$ 399,98",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:12:18-03:00",
+        "checkedAt": "2026-12-16T09:25:38-03:00",
         "niche": "casa"
       },
       {
@@ -1566,7 +1566,7 @@ window.BIGODE_OFFERS = {
           "shopId": "1860098702",
           "itemId": "58264684239"
         },
-        "checkedAt": "2026-12-15T22:12:19-03:00",
+        "checkedAt": "2026-12-16T09:25:39-03:00",
         "niche": "beleza"
       },
       {
@@ -1583,7 +1583,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 69,90",
         "originalPrice": "R$ 99,86",
         "discount": 30,
-        "checkedAt": "2026-12-15T22:12:20-03:00",
+        "checkedAt": "2026-12-16T09:25:40-03:00",
         "niche": "beleza"
       },
       {
@@ -1600,7 +1600,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 35,90",
         "originalPrice": "R$ 39,89",
         "discount": 10,
-        "checkedAt": "2026-12-15T22:12:21-03:00",
+        "checkedAt": "2026-12-16T09:25:41-03:00",
         "niche": "beleza"
       },
       {
@@ -1617,7 +1617,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 29,90",
         "originalPrice": "R$ 36,91",
         "discount": 19,
-        "checkedAt": "2026-12-15T22:12:22-03:00",
+        "checkedAt": "2026-12-16T09:25:43-03:00",
         "niche": "beleza"
       },
       {
@@ -1634,7 +1634,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 27,59",
         "originalPrice": "R$ 35,37",
         "discount": 22,
-        "checkedAt": "2026-12-15T22:12:23-03:00",
+        "checkedAt": "2026-12-16T09:25:44-03:00",
         "niche": "beleza"
       },
       {
@@ -1648,10 +1648,10 @@ window.BIGODE_OFFERS = {
           "shopId": "811879342",
           "itemId": "22392646521"
         },
-        "price": "R$ 89,90",
-        "originalPrice": "R$ 140,47",
-        "discount": 36,
-        "checkedAt": "2026-12-15T22:12:24-03:00",
+        "price": "R$ 139,90",
+        "originalPrice": "",
+        "discount": 0,
+        "checkedAt": "2026-12-16T09:25:45-03:00",
         "niche": "beleza"
       },
       {
@@ -1668,7 +1668,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 31,89",
         "originalPrice": "R$ 53,15",
         "discount": 40,
-        "checkedAt": "2026-12-15T22:12:26-03:00",
+        "checkedAt": "2026-12-16T09:25:46-03:00",
         "niche": "beleza"
       },
       {
@@ -1685,7 +1685,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 34,88",
         "originalPrice": "R$ 158,55",
         "discount": 78,
-        "checkedAt": "2026-12-15T22:12:27-03:00",
+        "checkedAt": "2026-12-16T09:25:47-03:00",
         "niche": "beleza"
       },
       {
@@ -1702,7 +1702,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 16,99",
         "originalPrice": "R$ 29,81",
         "discount": 43,
-        "checkedAt": "2026-12-15T22:12:28-03:00",
+        "checkedAt": "2026-12-16T09:25:48-03:00",
         "niche": "beleza"
       },
       {
@@ -1719,7 +1719,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 39,90",
         "originalPrice": "R$ 57,00",
         "discount": 30,
-        "checkedAt": "2026-12-15T22:12:29-03:00",
+        "checkedAt": "2026-12-16T09:25:49-03:00",
         "niche": "beleza"
       },
       {
@@ -1736,7 +1736,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 25,90",
         "originalPrice": "R$ 39,85",
         "discount": 35,
-        "checkedAt": "2026-12-15T22:12:30-03:00",
+        "checkedAt": "2026-12-16T09:25:50-03:00",
         "niche": "beleza"
       },
       {
@@ -1753,7 +1753,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 48,90",
         "originalPrice": "R$ 61,12",
         "discount": 20,
-        "checkedAt": "2026-12-15T22:12:32-03:00",
+        "checkedAt": "2026-12-16T09:25:51-03:00",
         "niche": "beleza"
       },
       {
@@ -1770,7 +1770,7 @@ window.BIGODE_OFFERS = {
           "shopId": "1439190466",
           "itemId": "18599879164"
         },
-        "checkedAt": "2026-12-15T22:12:33-03:00",
+        "checkedAt": "2026-12-16T09:25:53-03:00",
         "niche": "fitness"
       },
       {
@@ -1787,7 +1787,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 53,99",
         "originalPrice": "R$ 138,44",
         "discount": 61,
-        "checkedAt": "2026-12-15T22:12:34-03:00",
+        "checkedAt": "2026-12-16T09:25:54-03:00",
         "niche": "fitness"
       },
       {
@@ -1804,7 +1804,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 49,99",
         "originalPrice": "R$ 138,86",
         "discount": 64,
-        "checkedAt": "2026-12-15T22:12:35-03:00",
+        "checkedAt": "2026-12-16T09:25:55-03:00",
         "niche": "fitness"
       },
       {
@@ -1818,10 +1818,10 @@ window.BIGODE_OFFERS = {
           "shopId": "1754952251",
           "itemId": "58255822645"
         },
-        "price": "R$ 31,99",
-        "originalPrice": "R$ 49,22",
-        "discount": 35,
-        "checkedAt": "2026-12-15T22:12:37-03:00",
+        "price": "R$ 32,99",
+        "originalPrice": "R$ 49,24",
+        "discount": 33,
+        "checkedAt": "2026-12-16T09:25:56-03:00",
         "niche": "fitness"
       },
       {
@@ -1838,7 +1838,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,50",
         "originalPrice": "R$ 81,58",
         "discount": 81,
-        "checkedAt": "2026-12-15T22:12:38-03:00",
+        "checkedAt": "2026-12-16T09:25:57-03:00",
         "niche": "fitness"
       },
       {
@@ -1855,7 +1855,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 13,99",
         "originalPrice": "R$ 29,77",
         "discount": 53,
-        "checkedAt": "2026-12-15T22:12:39-03:00",
+        "checkedAt": "2026-12-16T09:25:58-03:00",
         "niche": "fitness"
       },
       {
@@ -1872,7 +1872,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,98",
         "originalPrice": "R$ 30,85",
         "discount": 32,
-        "checkedAt": "2026-12-15T22:12:40-03:00",
+        "checkedAt": "2026-12-16T09:25:59-03:00",
         "niche": "fitness"
       },
       {
@@ -1889,7 +1889,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,90",
         "originalPrice": "R$ 21,49",
         "discount": 26,
-        "checkedAt": "2026-12-15T22:12:41-03:00",
+        "checkedAt": "2026-12-16T09:26:00-03:00",
         "niche": "fitness"
       },
       {
@@ -1906,7 +1906,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 10,89",
         "originalPrice": "R$ 49,50",
         "discount": 78,
-        "checkedAt": "2026-12-15T22:12:42-03:00",
+        "checkedAt": "2026-12-16T09:26:02-03:00",
         "niche": "fitness"
       },
       {
@@ -1923,7 +1923,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 39,95",
         "originalPrice": "R$ 110,97",
         "discount": 64,
-        "checkedAt": "2026-12-15T22:12:44-03:00",
+        "checkedAt": "2026-12-16T09:26:03-03:00",
         "niche": "fitness"
       },
       {
@@ -1940,7 +1940,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 38,60",
         "originalPrice": "R$ 80,42",
         "discount": 52,
-        "checkedAt": "2026-12-15T22:12:45-03:00",
+        "checkedAt": "2026-12-16T09:26:04-03:00",
         "niche": "fitness"
       },
       {
@@ -1954,10 +1954,10 @@ window.BIGODE_OFFERS = {
           "shopId": "1566556194",
           "itemId": "22099191110"
         },
-        "price": "R$ 27,99",
-        "originalPrice": "R$ 116,62",
+        "price": "R$ 27,98",
+        "originalPrice": "R$ 116,58",
         "discount": 76,
-        "checkedAt": "2026-12-15T22:12:46-03:00",
+        "checkedAt": "2026-12-16T09:26:05-03:00",
         "niche": "fitness"
       },
       {
@@ -1974,16 +1974,16 @@ window.BIGODE_OFFERS = {
           "shopId": "832036467",
           "itemId": "22892833180"
         },
-        "checkedAt": "2026-12-15T22:12:47-03:00",
+        "checkedAt": "2026-12-16T09:26:06-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "ferramentas",
         "title": "Parafusadeira Furadeira de Impacto 48V com 2 Baterias e Maleta",
-        "price": "R$ 120,99",
-        "originalPrice": "R$ 252,06",
-        "discount": 52,
+        "price": "R$ 114,99",
+        "originalPrice": "R$ 249,98",
+        "discount": 54,
         "sales": 7287,
         "image": "https://cf.shopee.com.br/file/sg-11134201-823oc-moipjw1uysr064",
         "url": "https://s.shopee.com.br/6AmXo1W0ay",
@@ -1991,7 +1991,7 @@ window.BIGODE_OFFERS = {
           "shopId": "1459307687",
           "itemId": "21799836330"
         },
-        "checkedAt": "2026-12-15T22:12:49-03:00",
+        "checkedAt": "2026-12-16T09:26:07-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2008,7 +2008,7 @@ window.BIGODE_OFFERS = {
           "shopId": "1459307687",
           "itemId": "18199657078"
         },
-        "checkedAt": "2026-12-15T22:12:50-03:00",
+        "checkedAt": "2026-12-16T09:26:09-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2025,7 +2025,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 38,99",
         "originalPrice": "R$ 81,23",
         "discount": 52,
-        "checkedAt": "2026-12-15T22:12:51-03:00",
+        "checkedAt": "2026-12-16T09:26:10-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2042,7 +2042,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 27,99",
         "originalPrice": "R$ 50,89",
         "discount": 45,
-        "checkedAt": "2026-12-15T22:12:52-03:00",
+        "checkedAt": "2026-12-16T09:26:11-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2059,7 +2059,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 179,99",
         "originalPrice": "R$ 461,51",
         "discount": 61,
-        "checkedAt": "2026-12-15T22:12:54-03:00",
+        "checkedAt": "2026-12-16T09:26:12-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2076,7 +2076,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 22,99",
         "originalPrice": "R$ 99,96",
         "discount": 77,
-        "checkedAt": "2026-12-15T22:12:55-03:00",
+        "checkedAt": "2026-12-16T09:26:13-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2093,7 +2093,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 26,99",
         "originalPrice": "R$ 69,21",
         "discount": 61,
-        "checkedAt": "2026-12-15T22:12:56-03:00",
+        "checkedAt": "2026-12-16T09:26:14-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2110,7 +2110,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 10,99",
         "originalPrice": "R$ 24,98",
         "discount": 56,
-        "checkedAt": "2026-12-15T22:12:57-03:00",
+        "checkedAt": "2026-12-16T09:26:15-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2127,7 +2127,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,32",
         "originalPrice": "R$ 63,17",
         "discount": 71,
-        "checkedAt": "2026-12-15T22:12:58-03:00",
+        "checkedAt": "2026-12-16T09:26:16-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2141,10 +2141,10 @@ window.BIGODE_OFFERS = {
           "shopId": "1534896372",
           "itemId": "58216194800"
         },
-        "price": "R$ 15,99",
-        "originalPrice": "R$ 47,03",
+        "price": "R$ 13,99",
+        "originalPrice": "R$ 41,15",
         "discount": 66,
-        "checkedAt": "2026-12-15T22:12:59-03:00",
+        "checkedAt": "2026-12-16T09:26:18-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2158,10 +2158,10 @@ window.BIGODE_OFFERS = {
           "shopId": "939446263",
           "itemId": "52768536168"
         },
-        "price": "R$ 169,90",
-        "originalPrice": "R$ 246,23",
-        "discount": 31,
-        "checkedAt": "2026-12-15T22:13:01-03:00",
+        "price": "R$ 129,90",
+        "originalPrice": "R$ 245,09",
+        "discount": 47,
+        "checkedAt": "2026-12-16T09:26:19-03:00",
         "niche": "ferramentas"
       }
     ],
@@ -2195,7 +2195,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005008850261694"
         },
-        "checkedAt": "2026-12-15T22:11:37-03:00",
+        "checkedAt": "2026-12-16T09:25:00-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2211,7 +2211,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 56,33",
         "originalPrice": "R$ 151,63",
         "discount": 63,
-        "checkedAt": "2026-12-15T22:11:42-03:00",
+        "checkedAt": "2026-12-16T09:25:02-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2259,7 +2259,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 256,93",
         "originalPrice": "R$ 625,37",
         "discount": 59,
-        "checkedAt": "2026-12-15T22:11:53-03:00",
+        "checkedAt": "2026-12-16T09:25:46-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2272,10 +2272,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005011688729595"
         },
-        "price": "R$ 37,99",
-        "originalPrice": "R$ 39,99",
-        "discount": 5,
-        "checkedAt": "2026-12-15T22:11:55-03:00",
+        "price": "R$ 38,27",
+        "originalPrice": "R$ 43,99",
+        "discount": 13,
+        "checkedAt": "2026-12-16T09:25:47-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2291,7 +2291,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 336,67",
         "originalPrice": "R$ 673,34",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:11:57-03:00",
+        "checkedAt": "2026-12-16T09:25:52-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2307,7 +2307,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 17,30",
         "originalPrice": "R$ 43,08",
         "discount": 60,
-        "checkedAt": "2026-12-15T22:11:58-03:00",
+        "checkedAt": "2026-12-16T09:25:54-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2320,10 +2320,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005006995232696"
         },
-        "price": "R$ 20,99",
-        "originalPrice": "R$ 48,58",
-        "discount": 57,
-        "checkedAt": "2026-12-15T22:12:00-03:00",
+        "price": "R$ 21,33",
+        "originalPrice": "R$ 48,83",
+        "discount": 56,
+        "checkedAt": "2026-12-16T09:25:55-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2336,10 +2336,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005006678116483"
         },
-        "price": "R$ 35,89",
-        "originalPrice": "R$ 79,74",
-        "discount": 55,
-        "checkedAt": "2026-12-15T22:12:01-03:00",
+        "price": "R$ 36,19",
+        "originalPrice": "R$ 79,53",
+        "discount": 54,
+        "checkedAt": "2026-12-16T09:26:00-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2352,10 +2352,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005006997324750"
         },
-        "price": "R$ 53,61",
+        "price": "R$ 54,21",
         "originalPrice": "R$ 124,12",
-        "discount": 57,
-        "checkedAt": "2026-12-15T22:12:03-03:00",
+        "discount": 56,
+        "checkedAt": "2026-12-16T09:26:01-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2384,10 +2384,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005010450433504"
         },
-        "price": "R$ 37,09",
-        "originalPrice": "R$ 84,87",
+        "price": "R$ 37,10",
+        "originalPrice": "R$ 84,89",
         "discount": 56,
-        "checkedAt": "2026-12-15T02:08:22-03:00",
+        "checkedAt": "2026-12-16T09:26:23-03:00",
         "niche": "games"
       },
       {
@@ -2403,7 +2403,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 24,49",
         "originalPrice": "R$ 49,00",
         "discount": 50,
-        "checkedAt": "2026-12-15T02:08:24-03:00",
+        "checkedAt": "2026-12-16T09:26:28-03:00",
         "niche": "games"
       },
       {
@@ -2416,10 +2416,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005013469686301"
         },
-        "price": "R$ 303,85",
-        "originalPrice": "R$ 607,69",
-        "discount": 50,
-        "checkedAt": "2026-12-15T22:12:51-03:00",
+        "price": "R$ 262,99",
+        "originalPrice": "R$ 554,07",
+        "discount": 53,
+        "checkedAt": "2026-12-16T09:26:33-03:00",
         "niche": "games"
       },
       {
@@ -2448,10 +2448,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005006995109629"
         },
-        "price": "R$ 35,19",
-        "originalPrice": "R$ 74,07",
-        "discount": 52,
-        "checkedAt": "2026-12-15T02:08:32-03:00",
+        "price": "R$ 34,40",
+        "originalPrice": "R$ 72,44",
+        "discount": 53,
+        "checkedAt": "2026-12-16T09:27:06-03:00",
         "niche": "games"
       },
       {
@@ -2467,7 +2467,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 34,49",
         "originalPrice": "R$ 74,16",
         "discount": 53,
-        "checkedAt": "2026-12-15T22:13:18-03:00",
+        "checkedAt": "2026-12-16T09:27:07-03:00",
         "niche": "games"
       },
       {
@@ -2483,7 +2483,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 17,34",
         "originalPrice": "R$ 32,71",
         "discount": 47,
-        "checkedAt": "2026-12-15T22:13:23-03:00",
+        "checkedAt": "2026-12-16T09:27:12-03:00",
         "niche": "games"
       },
       {
@@ -2515,7 +2515,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,74",
         "originalPrice": "R$ 25,58",
         "discount": 19,
-        "checkedAt": "2026-12-15T22:13:26-03:00",
+        "checkedAt": "2026-12-16T09:27:44-03:00",
         "niche": "games"
       },
       {
@@ -2531,7 +2531,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 151,59",
         "originalPrice": "R$ 303,18",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:13:27-03:00",
+        "checkedAt": "2026-12-16T09:27:49-03:00",
         "niche": "games"
       },
       {
@@ -2544,26 +2544,26 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005012743092233"
         },
-        "price": "R$ 105,69",
-        "originalPrice": "R$ 211,37",
+        "price": "R$ 102,60",
+        "originalPrice": "R$ 205,21",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:13:28-03:00",
+        "checkedAt": "2026-12-16T09:27:54-03:00",
         "niche": "games"
       },
       {
         "source": "AliExpress",
         "category": "pet",
         "title": "Tapete Arranhador de Sisal para Gatos Protetor de Sofa",
-        "price": "R$ 22,50",
-        "originalPrice": "R$ 45,00",
-        "discount": 50,
+        "price": "R$ 21,33",
+        "originalPrice": "R$ 44,91",
+        "discount": 53,
         "sales": "98% avaliacoes positivas | 10.377 vendidos",
         "image": "https://ae-pic-a1.aliexpress-media.com/kf/S341b690cbe384a57a1bdda9d0f03b5046.jpg",
         "url": "https://s.click.aliexpress.com/e/_c35IBciJ",
         "ref": {
           "productId": "1005011654082041"
         },
-        "checkedAt": "2026-12-15T22:13:30-03:00",
+        "checkedAt": "2026-12-16T09:27:59-03:00",
         "niche": "casa"
       },
       {
@@ -2643,7 +2643,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 9,99",
         "originalPrice": "R$ 19,98",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:13:41-03:00",
+        "checkedAt": "2026-12-16T09:29:24-03:00",
         "niche": "casa"
       },
       {
@@ -2659,7 +2659,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 13,99",
         "originalPrice": "R$ 14,23",
         "discount": 2,
-        "checkedAt": "2026-12-15T22:13:43-03:00",
+        "checkedAt": "2026-12-16T09:29:29-03:00",
         "niche": "casa"
       },
       {
@@ -2672,10 +2672,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005008585669872"
         },
-        "price": "R$ 7,86",
-        "originalPrice": "R$ 17,54",
+        "price": "R$ 8,11",
+        "originalPrice": "R$ 18,07",
         "discount": 55,
-        "checkedAt": "2026-12-15T22:13:44-03:00",
+        "checkedAt": "2026-12-16T09:29:30-03:00",
         "niche": "casa"
       },
       {
@@ -2707,7 +2707,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 48,85",
         "originalPrice": "",
         "discount": 0,
-        "checkedAt": "2026-12-15T22:13:51-03:00",
+        "checkedAt": "2026-12-16T09:30:02-03:00",
         "niche": "casa"
       },
       {
@@ -2720,10 +2720,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005007038380495"
         },
-        "price": "R$ 14,20",
+        "price": "R$ 14,35",
         "originalPrice": "R$ 31,18",
         "discount": 54,
-        "checkedAt": "2026-12-15T22:13:52-03:00",
+        "checkedAt": "2026-12-16T09:30:04-03:00",
         "niche": "casa"
       },
       {
@@ -2736,18 +2736,18 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005009582410542"
         },
-        "price": "R$ 21,32",
-        "originalPrice": "R$ 48,81",
+        "price": "R$ 21,59",
+        "originalPrice": "R$ 48,87",
         "discount": 56,
-        "checkedAt": "2026-12-15T22:13:54-03:00",
+        "checkedAt": "2026-12-16T09:30:05-03:00",
         "niche": "casa"
       },
       {
         "source": "AliExpress",
         "category": "beleza",
         "title": "Kit Profissional Manicure e Pedicure 1/7 Pecas",
-        "price": "R$ 9,99",
-        "originalPrice": "R$ 22,85",
+        "price": "R$ 10,03",
+        "originalPrice": "R$ 22,70",
         "discount": 56,
         "sales": "98% avaliacoes positivas | 9.600 vendidos",
         "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6d3c5e88931c4847986fa9c445e67e11m.jpg",
@@ -2755,7 +2755,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005012258533541"
         },
-        "checkedAt": "2026-12-15T22:13:56-03:00",
+        "checkedAt": "2026-12-16T09:30:07-03:00",
         "niche": "beleza"
       },
       {
@@ -2768,10 +2768,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005010439252861"
         },
-        "price": "R$ 29,19",
-        "originalPrice": "R$ 66,81",
+        "price": "R$ 29,49",
+        "originalPrice": "R$ 66,77",
         "discount": 56,
-        "checkedAt": "2026-12-15T22:13:57-03:00",
+        "checkedAt": "2026-12-16T09:30:08-03:00",
         "niche": "beleza"
       },
       {
@@ -2784,10 +2784,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005007822450638"
         },
-        "price": "R$ 14,06",
-        "originalPrice": "R$ 28,11",
+        "price": "R$ 12,99",
+        "originalPrice": "R$ 25,92",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:13:58-03:00",
+        "checkedAt": "2026-12-16T09:30:13-03:00",
         "niche": "beleza"
       },
       {
@@ -2803,7 +2803,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 28,19",
         "originalPrice": "R$ 61,28",
         "discount": 54,
-        "checkedAt": "2026-12-15T22:14:00-03:00",
+        "checkedAt": "2026-12-16T09:30:18-03:00",
         "niche": "beleza"
       },
       {
@@ -2819,7 +2819,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 36,69",
         "originalPrice": "R$ 78,90",
         "discount": 53,
-        "checkedAt": "2026-12-15T22:14:02-03:00",
+        "checkedAt": "2026-12-16T09:30:23-03:00",
         "niche": "beleza"
       },
       {
@@ -2848,10 +2848,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005008429925489"
         },
-        "price": "R$ 19,47",
-        "originalPrice": "R$ 43,25",
-        "discount": 55,
-        "checkedAt": "2026-12-15T22:14:05-03:00",
+        "price": "R$ 19,69",
+        "originalPrice": "R$ 43,26",
+        "discount": 54,
+        "checkedAt": "2026-12-16T09:30:55-03:00",
         "niche": "beleza"
       },
       {
@@ -2864,10 +2864,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005010376355638"
         },
-        "price": "R$ 10,10",
+        "price": "R$ 9,59",
         "originalPrice": "R$ 20,22",
-        "discount": 50,
-        "checkedAt": "2026-12-15T22:14:06-03:00",
+        "discount": 53,
+        "checkedAt": "2026-12-16T09:31:00-03:00",
         "niche": "beleza"
       },
       {
@@ -2883,7 +2883,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,31",
         "originalPrice": "R$ 40,69",
         "discount": 55,
-        "checkedAt": "2026-12-15T22:14:11-03:00",
+        "checkedAt": "2026-12-16T09:31:02-03:00",
         "niche": "beleza"
       },
       {
@@ -2896,10 +2896,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005007457277100"
         },
-        "price": "R$ 9,24",
-        "originalPrice": "R$ 28,18",
-        "discount": 67,
-        "checkedAt": "2026-12-15T22:14:13-03:00",
+        "price": "R$ 8,79",
+        "originalPrice": "R$ 28,19",
+        "discount": 69,
+        "checkedAt": "2026-12-16T09:31:03-03:00",
         "niche": "beleza"
       },
       {
@@ -2915,7 +2915,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 12,20",
         "originalPrice": "R$ 28,53",
         "discount": 57,
-        "checkedAt": "2026-12-15T22:14:14-03:00",
+        "checkedAt": "2026-12-16T09:31:04-03:00",
         "niche": "beleza"
       },
       {
@@ -2931,7 +2931,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 29,70",
         "originalPrice": "R$ 45,00",
         "discount": 34,
-        "checkedAt": "2026-12-15T22:14:16-03:00",
+        "checkedAt": "2026-12-16T09:31:06-03:00",
         "niche": "beleza"
       },
       {
@@ -2947,7 +2947,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005012978011412"
         },
-        "checkedAt": "2026-12-15T22:14:17-03:00",
+        "checkedAt": "2026-12-16T09:31:08-03:00",
         "niche": "fitness"
       },
       {
@@ -2960,10 +2960,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005006997546458"
         },
-        "price": "R$ 12,05",
-        "originalPrice": "R$ 25,92",
+        "price": "R$ 12,06",
+        "originalPrice": "R$ 25,94",
         "discount": 54,
-        "checkedAt": "2026-12-15T02:09:58-03:00",
+        "checkedAt": "2026-12-16T09:31:09-03:00",
         "niche": "fitness"
       },
       {
@@ -2976,10 +2976,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005009045232494"
         },
-        "price": "R$ 40,79",
-        "originalPrice": "R$ 94,40",
-        "discount": 57,
-        "checkedAt": "2026-12-15T22:14:39-03:00",
+        "price": "R$ 41,79",
+        "originalPrice": "R$ 95,67",
+        "discount": 56,
+        "checkedAt": "2026-12-16T09:31:10-03:00",
         "niche": "fitness"
       },
       {
@@ -2995,7 +2995,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 74,29",
         "originalPrice": "R$ 148,58",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:14:41-03:00",
+        "checkedAt": "2026-12-16T09:31:12-03:00",
         "niche": "fitness"
       },
       {
@@ -3011,7 +3011,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 12,89",
         "originalPrice": "R$ 26,85",
         "discount": 52,
-        "checkedAt": "2026-12-15T22:14:42-03:00",
+        "checkedAt": "2026-12-16T09:31:17-03:00",
         "niche": "fitness"
       },
       {
@@ -3088,10 +3088,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005012106622739"
         },
-        "price": "R$ 10,65",
-        "originalPrice": "R$ 24,88",
+        "price": "R$ 10,66",
+        "originalPrice": "R$ 24,90",
         "discount": 57,
-        "checkedAt": "2026-12-15T02:10:36-03:00",
+        "checkedAt": "2026-12-16T09:32:20-03:00",
         "niche": "fitness"
       },
       {
@@ -3104,10 +3104,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005013255717015"
         },
-        "price": "R$ 19,19",
+        "price": "R$ 18,23",
         "originalPrice": "R$ 38,39",
-        "discount": 50,
-        "checkedAt": "2026-12-15T22:16:32-03:00",
+        "discount": 53,
+        "checkedAt": "2026-12-16T09:32:25-03:00",
         "niche": "fitness"
       },
       {
@@ -3139,7 +3139,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005008406176499"
         },
-        "checkedAt": "2026-12-15T22:16:38-03:00",
+        "checkedAt": "2026-12-16T09:32:47-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3155,7 +3155,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005006678196106"
         },
-        "checkedAt": "2026-12-15T22:16:39-03:00",
+        "checkedAt": "2026-12-16T09:32:49-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3200,10 +3200,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005009193781794"
         },
-        "price": "R$ 107,29",
-        "originalPrice": "R$ 214,58",
+        "price": "R$ 106,59",
+        "originalPrice": "R$ 213,18",
         "discount": 50,
-        "checkedAt": "2026-12-15T22:17:14-03:00",
+        "checkedAt": "2026-12-16T09:33:32-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3219,7 +3219,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 8,89",
         "originalPrice": "R$ 24,15",
         "discount": 63,
-        "checkedAt": "2026-12-15T22:17:15-03:00",
+        "checkedAt": "2026-12-16T09:33:43-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3235,7 +3235,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,61",
         "originalPrice": "R$ 35,00",
         "discount": 55,
-        "checkedAt": "2026-12-15T22:17:27-03:00",
+        "checkedAt": "2026-12-16T09:33:45-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3264,10 +3264,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005010157020393"
         },
-        "price": "R$ 519,83",
+        "price": "R$ 493,84",
         "originalPrice": "R$ 1.039,66",
-        "discount": 50,
-        "checkedAt": "2026-12-15T22:17:30-03:00",
+        "discount": 52,
+        "checkedAt": "2026-12-16T09:34:07-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3280,10 +3280,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005013255385431"
         },
-        "price": "R$ 172,59",
-        "originalPrice": "R$ 383,15",
-        "discount": 55,
-        "checkedAt": "2026-12-15T22:17:31-03:00",
+        "price": "R$ 174,59",
+        "originalPrice": "R$ 383,24",
+        "discount": 54,
+        "checkedAt": "2026-12-16T09:34:12-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3299,7 +3299,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 10,71",
         "originalPrice": "R$ 21,03",
         "discount": 49,
-        "checkedAt": "2026-12-15T22:17:36-03:00",
+        "checkedAt": "2026-12-16T09:34:13-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3312,10 +3312,10 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005007010437525"
         },
-        "price": "R$ 238,88",
+        "price": "R$ 226,93",
         "originalPrice": "R$ 548,70",
-        "discount": 56,
-        "checkedAt": "2026-12-15T22:17:37-03:00",
+        "discount": 59,
+        "checkedAt": "2026-12-16T09:34:14-03:00",
         "niche": "ferramentas"
       }
     ],
