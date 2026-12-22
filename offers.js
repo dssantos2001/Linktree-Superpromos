@@ -1,5 +1,5 @@
 window.BIGODE_OFFERS = {
-  "updatedAt": "2026-12-22T13:51:50-03:00",
+  "updatedAt": "2026-12-22T19:02:13-03:00",
   "markets": {
     "mercado": [
       {
@@ -12,7 +12,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_735657-MLA74476572905_022024-V.webp",
         "url": "https://meli.la/2hirV1t",
-        "checkedAt": "2026-12-22T13:46:34-03:00",
+        "checkedAt": "2026-12-22T18:57:49-03:00",
         "niche": "eletronicos"
       },
       {
@@ -25,7 +25,7 @@ window.BIGODE_OFFERS = {
         "sales": "Samsung | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_967872-MLA87279987383_072025-V.webp",
         "url": "https://meli.la/1mBnoti",
-        "checkedAt": "2026-12-22T13:46:35-03:00",
+        "checkedAt": "2026-12-22T18:57:51-03:00",
         "niche": "eletronicos"
       },
       {
@@ -33,39 +33,39 @@ window.BIGODE_OFFERS = {
         "category": "fone de ouvido bluetooth",
         "niche": "eletronicos",
         "title": "Fone de Ouvido Soundcore by Anker P20i Bluetooth 5.3, 30h de Bateria",
-        "price": "R$ 124,00",
-        "originalPrice": "",
-        "discount": 0,
+        "price": "R$ 149,00",
+        "originalPrice": "R$ 299,00",
+        "discount": 50,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-O.webp",
         "url": "https://meli.la/1FF9cNJ",
-        "checkedAt": "2026-12-22T13:46:37-03:00"
+        "checkedAt": "2026-12-22T18:57:52-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "smartwatch",
         "niche": "eletronicos",
         "title": "Relógio Inteligente Smartwatch GPS Amoled 3ATM Sport Preto",
-        "price": "R$ 329,00",
-        "originalPrice": "R$ 599,00",
-        "discount": 45,
+        "price": "R$ 290,00",
+        "originalPrice": "",
+        "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_984233-MLA105531058053_012026-O.webp",
         "url": "https://meli.la/1VkVuG4",
-        "checkedAt": "2026-12-22T13:46:38-03:00"
+        "checkedAt": "2026-12-22T18:57:53-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "caixa de som bluetooth",
         "niche": "eletronicos",
         "title": "Caixa de Som Bluetooth Portátil JBL Boombox 4, 210W",
-        "price": "R$ 2.389,00",
+        "price": "R$ 2.519,00",
         "originalPrice": "",
         "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_863194-MLA118534430667_092026-O.webp",
         "url": "https://meli.la/2dgi2fY",
-        "checkedAt": "2026-12-22T13:46:40-03:00"
+        "checkedAt": "2026-12-22T18:57:55-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -78,7 +78,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_889169-MLA96868779849_102025-O.webp",
         "url": "https://meli.la/1zyjXGE",
-        "checkedAt": "2026-12-22T13:46:41-03:00"
+        "checkedAt": "2026-12-22T18:57:56-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -91,7 +91,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_765444-MLA120009570640_112026-O.webp",
         "url": "https://meli.la/2BMkLSY",
-        "checkedAt": "2026-12-22T13:46:43-03:00"
+        "checkedAt": "2026-12-22T18:57:58-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -104,7 +104,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_719636-MLA99381510294_112025-O.webp",
         "url": "https://meli.la/33P5qze",
-        "checkedAt": "2026-12-22T13:46:44-03:00"
+        "checkedAt": "2026-12-22T18:57:59-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -117,20 +117,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_814549-MLA118334012041_092026-O.webp",
         "url": "https://meli.la/2oZp6f3",
-        "checkedAt": "2026-12-22T13:46:46-03:00"
+        "checkedAt": "2026-12-22T18:58:01-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "smart tv",
         "niche": "eletronicos",
         "title": "Smart TV 4K 50\" LG QNED Mini LED AI QNED70 2026",
-        "price": "R$ 2.480,00",
+        "price": "R$ 2.425,00",
         "originalPrice": "R$ 3.099,00",
-        "discount": 20,
+        "discount": 22,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_952238-MLA115300753579_072026-O.webp",
         "url": "https://meli.la/29XTbnz",
-        "checkedAt": "2026-12-22T13:46:47-03:00"
+        "checkedAt": "2026-12-22T18:58:02-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -143,7 +143,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_723680-MLA121916642941_112026-O.webp",
         "url": "https://meli.la/2zSnQ9k",
-        "checkedAt": "2026-12-22T13:46:49-03:00"
+        "checkedAt": "2026-12-22T18:58:03-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -156,7 +156,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-O.webp",
         "url": "https://meli.la/2vxPJ8F",
-        "checkedAt": "2026-12-22T13:46:50-03:00"
+        "checkedAt": "2026-12-22T18:58:05-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -168,7 +168,7 @@ window.BIGODE_OFFERS = {
         "sales": "Microsoft | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_706410-MLA54692702580_032023-V.webp",
         "url": "https://meli.la/1KjqMLZ",
-        "checkedAt": "2026-12-22T13:46:52-03:00",
+        "checkedAt": "2026-12-22T18:58:06-03:00",
         "niche": "games"
       },
       {
@@ -182,7 +182,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_891520-MLA97399587870_112025-O.webp",
         "url": "https://meli.la/1iq9Q1h",
-        "checkedAt": "2026-12-22T13:46:53-03:00"
+        "checkedAt": "2026-12-22T18:58:08-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -195,7 +195,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_762912-MLA105696431793_012026-O.webp",
         "url": "https://meli.la/1goBeV8",
-        "checkedAt": "2026-12-22T13:46:55-03:00"
+        "checkedAt": "2026-12-22T18:58:09-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -208,7 +208,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_756719-MLA92558518158_092025-O.webp",
         "url": "https://meli.la/1TiXooT",
-        "checkedAt": "2026-12-22T13:46:56-03:00"
+        "checkedAt": "2026-12-22T18:58:10-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -221,7 +221,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_698387-MLA112152526650_062026-O.webp",
         "url": "https://meli.la/2iX58Zr",
-        "checkedAt": "2026-12-22T13:46:58-03:00"
+        "checkedAt": "2026-12-22T18:58:12-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -234,7 +234,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_664235-MLA112022117474_062026-O.webp",
         "url": "https://meli.la/2gKLJDZ",
-        "checkedAt": "2026-12-22T13:46:59-03:00"
+        "checkedAt": "2026-12-22T18:58:13-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -247,7 +247,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-O.webp",
         "url": "https://meli.la/1b95Tus",
-        "checkedAt": "2026-12-22T13:47:01-03:00"
+        "checkedAt": "2026-12-22T18:58:15-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -260,20 +260,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_962495-MLA116220464242_092026-O.webp",
         "url": "https://meli.la/225LCQq",
-        "checkedAt": "2026-12-22T13:47:02-03:00"
+        "checkedAt": "2026-12-22T18:58:16-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "controle playstation",
         "niche": "games",
         "title": "Controle Sem Fio Sony PlayStation 5 DualSense Midnight Black",
-        "price": "R$ 439,90",
+        "price": "R$ 460,00",
         "originalPrice": "",
         "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-O.webp",
         "url": "https://meli.la/1uBT6Ws",
-        "checkedAt": "2026-12-22T13:47:04-03:00"
+        "checkedAt": "2026-12-22T18:58:17-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -286,45 +286,45 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-O.webp",
         "url": "https://meli.la/1Lau34G",
-        "checkedAt": "2026-12-22T13:47:05-03:00"
+        "checkedAt": "2026-12-22T18:58:19-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "mouse gamer",
         "niche": "games",
         "title": "Mouse Gamer Redragon Cobra Chroma M711 12.400 DPI RGB",
-        "price": "R$ 77,00",
+        "price": "R$ 78,00",
         "originalPrice": "",
         "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-O.webp",
         "url": "https://meli.la/2QJX62n",
-        "checkedAt": "2026-12-22T13:47:07-03:00"
+        "checkedAt": "2026-12-22T18:58:20-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "teclado gamer",
         "niche": "games",
         "title": "Teclado Magnético Monsgeek Akko Fun60 Pro RGB 60%",
-        "price": "R$ 219,12",
-        "originalPrice": "R$ 249,00",
-        "discount": 12,
+        "price": "R$ 193,00",
+        "originalPrice": "R$ 369,00",
+        "discount": 48,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-O.webp",
         "url": "https://meli.la/2kMXEYj",
-        "checkedAt": "2026-12-22T13:47:08-03:00"
+        "checkedAt": "2026-12-22T18:58:22-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "cozinha",
         "title": "Cafeteira Nescafe Dolce Gusto Mini Me Vermelha e Preta",
-        "price": "R$ 449,90",
-        "originalPrice": "R$ 579,90",
-        "discount": 22,
+        "price": "R$ 579,90",
+        "originalPrice": "",
+        "discount": 0,
         "sales": "Nescafe | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_920452-MLA99875518403_112025-V.webp",
         "url": "https://meli.la/2f3BcFk",
-        "checkedAt": "2026-12-22T13:47:10-03:00",
+        "checkedAt": "2026-12-22T18:58:23-03:00",
         "niche": "casa"
       },
       {
@@ -337,7 +337,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_831652-MLA119453464213_102026-V.webp",
         "url": "https://meli.la/11HpkLG",
-        "checkedAt": "2026-12-22T13:47:11-03:00",
+        "checkedAt": "2026-12-22T18:58:24-03:00",
         "niche": "casa"
       },
       {
@@ -350,7 +350,7 @@ window.BIGODE_OFFERS = {
         "sales": "Papaiz | Preco no Pix",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_803233-MLA111146746461_052026-V.webp",
         "url": "https://meli.la/1PrSofS",
-        "checkedAt": "2026-12-22T13:47:13-03:00",
+        "checkedAt": "2026-12-22T18:58:26-03:00",
         "niche": "casa"
       },
       {
@@ -364,7 +364,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_733961-MLA115050784182_082026-O.webp",
         "url": "https://meli.la/1f49g5q",
-        "checkedAt": "2026-12-22T13:47:14-03:00"
+        "checkedAt": "2026-12-22T18:58:27-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -377,7 +377,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_846694-MLA120225355865_102026-O.webp",
         "url": "https://meli.la/127LVKk",
-        "checkedAt": "2026-12-22T13:47:16-03:00"
+        "checkedAt": "2026-12-22T18:58:29-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -390,7 +390,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_766837-MLA98259429221_112025-O.webp",
         "url": "https://meli.la/2MUVdtT",
-        "checkedAt": "2026-12-22T13:47:17-03:00"
+        "checkedAt": "2026-12-22T18:58:30-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -403,20 +403,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_748103-MLA99906601653_112025-O.webp",
         "url": "https://meli.la/2hdVxv8",
-        "checkedAt": "2026-12-22T13:47:19-03:00"
+        "checkedAt": "2026-12-22T18:58:31-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "fechadura digital",
         "niche": "casa",
         "title": "Fechadura Digital de Sobrepor Intelbras FR 101 Preta",
-        "price": "R$ 217,60",
+        "price": "R$ 256,00",
         "originalPrice": "R$ 309,90",
-        "discount": 30,
+        "discount": 17,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_916058-MLA109588424588_042026-O.webp",
         "url": "https://meli.la/2ysjiMD",
-        "checkedAt": "2026-12-22T13:47:20-03:00"
+        "checkedAt": "2026-12-22T18:58:33-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -429,20 +429,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_982900-MLA100082607605_122025-O.webp",
         "url": "https://meli.la/2bw85RN",
-        "checkedAt": "2026-12-22T13:47:22-03:00"
+        "checkedAt": "2026-12-22T18:58:34-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "air fryer",
         "niche": "casa",
         "title": "Air Fryer Oven Britânia 11L 8 Funções 1800W BAF11A",
-        "price": "R$ 464,00",
+        "price": "R$ 1.256,00",
         "originalPrice": "",
         "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_866410-MLA106357490185_022026-O.webp",
         "url": "https://meli.la/14bBjv2",
-        "checkedAt": "2026-12-22T13:47:24-03:00"
+        "checkedAt": "2026-12-22T18:58:36-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -455,33 +455,33 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_836493-MLA119919360079_102026-O.webp",
         "url": "https://meli.la/19yzknV",
-        "checkedAt": "2026-12-22T13:47:25-03:00"
+        "checkedAt": "2026-12-22T18:58:37-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "jogo de panelas",
         "niche": "casa",
         "title": "Conjunto de Panelas Antiaderente 10 Peças Imperial",
-        "price": "R$ 183,90",
+        "price": "R$ 239,90",
         "originalPrice": "",
         "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_881674-MLA106260237067_012026-O.webp",
         "url": "https://meli.la/2rwABPp",
-        "checkedAt": "2026-12-22T13:47:27-03:00"
+        "checkedAt": "2026-12-22T18:58:38-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "perfume masculino",
         "niche": "beleza",
         "title": "Perfume Floratta Flores Secretas 75ml O Boticário",
-        "price": "R$ 121,00",
+        "price": "R$ 104,99",
         "originalPrice": "",
         "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_889465-MLA99767551238_122025-O.webp",
         "url": "https://meli.la/1VAp8Mb",
-        "checkedAt": "2026-12-22T13:47:28-03:00"
+        "checkedAt": "2026-12-22T18:58:40-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -494,7 +494,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_853204-MLB119940047190_112026-O.webp",
         "url": "https://meli.la/2iWHsrp",
-        "checkedAt": "2026-12-22T13:47:30-03:00"
+        "checkedAt": "2026-12-22T18:58:41-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -507,20 +507,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_875331-MLA117081876247_092026-O.webp",
         "url": "https://meli.la/1TFnBtC",
-        "checkedAt": "2026-12-22T13:47:31-03:00"
+        "checkedAt": "2026-12-22T18:58:43-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "prancha alisadora",
         "niche": "beleza",
         "title": "Chapinha Profissional Lizze Extreme 480",
-        "price": "R$ 379,05",
-        "originalPrice": "R$ 459,00",
-        "discount": 17,
+        "price": "R$ 372,24",
+        "originalPrice": "R$ 670,09",
+        "discount": 44,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_912494-MLA99992658679_112025-O.webp",
         "url": "https://meli.la/2GQsNkR",
-        "checkedAt": "2026-12-22T13:47:33-03:00"
+        "checkedAt": "2026-12-22T18:58:44-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -533,33 +533,33 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_963728-MLA99930559657_112025-O.webp",
         "url": "https://meli.la/1Yrvtfd",
-        "checkedAt": "2026-12-22T13:47:34-03:00"
+        "checkedAt": "2026-12-22T18:58:45-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "hidratante corporal",
         "niche": "beleza",
         "title": "Loção Hidratante Corporal CeraVe 3 Ceramidas 473ml",
-        "price": "R$ 103,53",
-        "originalPrice": "R$ 143,90",
-        "discount": 28,
+        "price": "R$ 124,90",
+        "originalPrice": "",
+        "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_930930-MLA118355221530_102026-O.webp",
         "url": "https://meli.la/2ncCejh",
-        "checkedAt": "2026-12-22T13:47:36-03:00"
+        "checkedAt": "2026-12-22T18:58:47-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "serum facial",
         "niche": "beleza",
         "title": "Creme Multirreparador Cicaplast Baume B5+ La Roche-Posay 40ml",
-        "price": "R$ 82,01",
+        "price": "R$ 73,81",
         "originalPrice": "R$ 109,90",
-        "discount": 25,
+        "discount": 33,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_695558-MLA119937437423_102026-O.webp",
         "url": "https://meli.la/1nEaZaK",
-        "checkedAt": "2026-12-22T13:47:38-03:00"
+        "checkedAt": "2026-12-22T18:58:48-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -572,20 +572,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_617155-MLA118231595864_102026-O.webp",
         "url": "https://meli.la/2jxH3oh",
-        "checkedAt": "2026-12-22T13:47:39-03:00"
+        "checkedAt": "2026-12-22T18:58:50-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "protetor solar",
         "niche": "beleza",
         "title": "Protetor Solar Antimanchas com Cor em Bastão FPS 90 Sallve",
-        "price": "R$ 59,20",
+        "price": "R$ 59,64",
         "originalPrice": "R$ 79,90",
-        "discount": 26,
+        "discount": 25,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_690853-MLA99434991990_112025-O.webp",
         "url": "https://meli.la/2bE55vC",
-        "checkedAt": "2026-12-22T13:47:41-03:00"
+        "checkedAt": "2026-12-22T18:58:51-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -598,7 +598,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_655896-MLU72845973255_112023-O.webp",
         "url": "https://meli.la/1b1FsmD",
-        "checkedAt": "2026-12-22T13:47:42-03:00"
+        "checkedAt": "2026-12-22T18:58:53-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -611,7 +611,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_625242-MLA109735920377_032026-O.webp",
         "url": "https://meli.la/1k8ed1D",
-        "checkedAt": "2026-12-22T13:47:44-03:00"
+        "checkedAt": "2026-12-22T18:58:54-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -624,7 +624,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_999891-MLA99419559234_112025-O.webp",
         "url": "https://meli.la/1QLzfdZ",
-        "checkedAt": "2026-12-22T13:47:45-03:00"
+        "checkedAt": "2026-12-22T18:58:56-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -636,7 +636,7 @@ window.BIGODE_OFFERS = {
         "sales": "Puma | Frete gratis",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_952078-MLA106636612396_022026-V.webp",
         "url": "https://meli.la/2nn2Eod",
-        "checkedAt": "2026-12-22T13:47:47-03:00",
+        "checkedAt": "2026-12-22T18:58:57-03:00",
         "niche": "fitness"
       },
       {
@@ -649,7 +649,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-V.webp",
         "url": "https://meli.la/1jK7rjm",
-        "checkedAt": "2026-12-22T13:47:48-03:00",
+        "checkedAt": "2026-12-22T18:58:59-03:00",
         "niche": "fitness"
       },
       {
@@ -662,7 +662,7 @@ window.BIGODE_OFFERS = {
         "sales": "Max Titanium",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_813467-MLA112393792119_052026-V.webp",
         "url": "https://meli.la/15HNwTZ",
-        "checkedAt": "2026-12-22T13:47:50-03:00",
+        "checkedAt": "2026-12-22T18:59:00-03:00",
         "niche": "fitness"
       },
       {
@@ -689,7 +689,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_744718-MLA116905886210_092026-O.webp",
         "url": "https://meli.la/2zrkvmx",
-        "checkedAt": "2026-12-22T13:47:53-03:00"
+        "checkedAt": "2026-12-22T18:59:03-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -702,7 +702,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_604942-MLA118643998329_102026-O.webp",
         "url": "https://meli.la/1DpvSow",
-        "checkedAt": "2026-12-22T13:47:55-03:00"
+        "checkedAt": "2026-12-22T18:59:05-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -728,7 +728,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-O.webp",
         "url": "https://meli.la/1vXKTqP",
-        "checkedAt": "2026-12-22T13:47:58-03:00"
+        "checkedAt": "2026-12-22T18:59:08-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -741,7 +741,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_707007-MLA99931804565_112025-O.webp",
         "url": "https://meli.la/22rToZJ",
-        "checkedAt": "2026-12-22T13:48:00-03:00"
+        "checkedAt": "2026-12-22T18:59:09-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -767,7 +767,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_726141-MLA110658004725_042026-O.webp",
         "url": "https://meli.la/2qTEbqW",
-        "checkedAt": "2026-12-22T13:48:03-03:00"
+        "checkedAt": "2026-12-22T18:59:12-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -780,7 +780,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_736679-MLA121751753241_112026-O.webp",
         "url": "https://meli.la/1HidgEw",
-        "checkedAt": "2026-12-22T13:48:05-03:00"
+        "checkedAt": "2026-12-22T18:59:13-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -792,7 +792,7 @@ window.BIGODE_OFFERS = {
         "sales": "Kit completo | Bivolt",
         "image": "https://http2.mlstatic.com/D_Q_NP_2X_835659-MLA116548375638_092026-V.webp",
         "url": "https://meli.la/1svnJEp",
-        "checkedAt": "2026-12-22T13:48:06-03:00",
+        "checkedAt": "2026-12-22T18:59:15-03:00",
         "niche": "ferramentas"
       },
       {
@@ -806,20 +806,20 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_876929-MLA101777298433_122025-O.webp",
         "url": "https://meli.la/2sprted",
-        "checkedAt": "2026-12-22T13:48:08-03:00"
+        "checkedAt": "2026-12-22T18:59:16-03:00"
       },
       {
         "source": "Mercado Livre",
         "category": "trena laser",
         "niche": "ferramentas",
         "title": "Nível Laser Luatek Level Pro 03 com Trena e Régua",
-        "price": "R$ 25,10",
-        "originalPrice": "R$ 26,90",
-        "discount": 7,
+        "price": "R$ 25,20",
+        "originalPrice": "",
+        "discount": 0,
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_712733-MLA119027723457_102026-O.webp",
         "url": "https://meli.la/2Lj7o1r",
-        "checkedAt": "2026-12-22T13:48:09-03:00"
+        "checkedAt": "2026-12-22T18:59:18-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -832,7 +832,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_842487-MLA120158163710_112026-O.webp",
         "url": "https://meli.la/2AQybWi",
-        "checkedAt": "2026-12-22T13:48:11-03:00"
+        "checkedAt": "2026-12-22T18:59:19-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -845,7 +845,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_933618-MLA113308998651_062026-O.webp",
         "url": "https://meli.la/2286Zgu",
-        "checkedAt": "2026-12-22T13:48:12-03:00"
+        "checkedAt": "2026-12-22T18:59:21-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -858,7 +858,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_946931-MLA112216224006_062026-O.webp",
         "url": "https://meli.la/12GxBQL",
-        "checkedAt": "2026-12-22T13:48:14-03:00"
+        "checkedAt": "2026-12-22T18:59:22-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -871,7 +871,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_870161-MLA120459134357_102026-O.webp",
         "url": "https://meli.la/27jXff8",
-        "checkedAt": "2026-12-22T13:48:15-03:00"
+        "checkedAt": "2026-12-22T18:59:23-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -884,7 +884,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_902029-MLA115080685203_072026-O.webp",
         "url": "https://meli.la/2Rz4tzZ",
-        "checkedAt": "2026-12-22T13:48:17-03:00"
+        "checkedAt": "2026-12-22T18:59:25-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -897,7 +897,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-O.webp",
         "url": "https://meli.la/18hybpw",
-        "checkedAt": "2026-12-22T13:48:18-03:00"
+        "checkedAt": "2026-12-22T18:59:26-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -910,7 +910,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_863906-MLA110244293958_052026-O.webp",
         "url": "https://meli.la/1CaCiqe",
-        "checkedAt": "2026-12-22T13:48:20-03:00"
+        "checkedAt": "2026-12-22T18:59:28-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -923,7 +923,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_783016-MLA99454285438_112025-O.webp",
         "url": "https://meli.la/2av2tCa",
-        "checkedAt": "2026-12-22T13:48:21-03:00"
+        "checkedAt": "2026-12-22T18:59:29-03:00"
       },
       {
         "source": "Mercado Livre",
@@ -936,7 +936,7 @@ window.BIGODE_OFFERS = {
         "sales": "Mais vendido",
         "image": "https://http2.mlstatic.com/D_NQ_NP_693251-MLA112453781702_062026-O.webp",
         "url": "https://meli.la/2JCWmsx",
-        "checkedAt": "2026-12-22T13:48:23-03:00"
+        "checkedAt": "2026-12-22T18:59:30-03:00"
       }
     ],
     "shopee": [
@@ -947,21 +947,21 @@ window.BIGODE_OFFERS = {
         "price": "R$ 33,99",
         "originalPrice": "R$ 99,97",
         "discount": 66,
-        "sales": 8177,
+        "sales": 8196,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7rff1-m96a3707agyh54",
         "url": "https://s.shopee.com.br/3qOd1f3FnX",
         "ref": {
           "shopId": "987393610",
           "itemId": "23098440348"
         },
-        "checkedAt": "2026-12-22T13:46:33-03:00",
+        "checkedAt": "2026-12-22T18:57:49-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "fone bluetooth",
         "title": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
-        "sales": 6735,
+        "sales": 6133,
         "image": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
         "url": "https://s.shopee.com.br/50atpqmKjX",
         "ref": {
@@ -971,14 +971,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,99",
         "originalPrice": "R$ 68,93",
         "discount": 71,
-        "checkedAt": "2026-12-22T13:46:34-03:00",
+        "checkedAt": "2026-12-22T18:57:50-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "caixa de som bluetooth",
         "title": "Rádio Caixa de Som Bluetooth Recarregável Lanterna Retro Portátil FM AM USB SD Pilha",
-        "sales": 2890,
+        "sales": 2792,
         "image": "https://cf.shopee.com.br/file/br-11134207-820me-mogu34styw3n6e",
         "url": "https://s.shopee.com.br/qlKsZ1ZEA",
         "ref": {
@@ -988,14 +988,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 74,90",
         "originalPrice": "R$ 141,32",
         "discount": 47,
-        "checkedAt": "2026-12-22T13:46:36-03:00",
+        "checkedAt": "2026-12-22T18:57:51-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "smartwatch",
         "title": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na",
-        "sales": 5503,
+        "sales": 5514,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7rffv-m43cb4hjqxjrce",
         "url": "https://s.shopee.com.br/AUvq0SmNpY",
         "ref": {
@@ -1005,14 +1005,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 22,98",
         "originalPrice": "R$ 38,30",
         "discount": 40,
-        "checkedAt": "2026-12-22T13:46:37-03:00",
+        "checkedAt": "2026-12-22T18:57:52-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "carregador turbo",
         "title": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
-        "sales": 8079,
+        "sales": 7699,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-lpcg9rytbas79a",
         "url": "https://s.shopee.com.br/4fy3Rv0xAf",
         "ref": {
@@ -1022,14 +1022,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,49",
         "originalPrice": "R$ 49,97",
         "discount": 63,
-        "checkedAt": "2026-12-22T13:46:38-03:00",
+        "checkedAt": "2026-12-22T18:57:53-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "ring light",
         "title": "Ring Light Iluminador Anel Luz 30cm 12 Polegadas Tripé 2,1m MarisaStore",
-        "sales": 2084,
+        "sales": 2101,
         "image": "https://cf.shopee.com.br/file/sg-11134201-824ha-menfu27m5p1jfb",
         "url": "https://s.shopee.com.br/9fMjOnyo07",
         "ref": {
@@ -1039,14 +1039,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 49,99",
         "originalPrice": "R$ 89,27",
         "discount": 44,
-        "checkedAt": "2026-12-22T13:46:39-03:00",
+        "checkedAt": "2026-12-22T18:57:55-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "mouse sem fio",
         "title": "Mouse sem fio dual band receptor nano 2,4ghz / Bluetooth RGB recarregável MS-S350L",
-        "sales": 2926,
+        "sales": 2956,
         "image": "https://cf.shopee.com.br/file/sg-11134201-8258o-mts6opcfhceia2",
         "url": "https://s.shopee.com.br/60TR24Ypce",
         "ref": {
@@ -1056,14 +1056,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,99",
         "originalPrice": "R$ 38,07",
         "discount": 58,
-        "checkedAt": "2026-12-22T13:46:40-03:00",
+        "checkedAt": "2026-12-22T18:57:56-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "power bank",
         "title": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
-        "sales": 9453,
+        "sales": 9077,
         "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
         "url": "https://s.shopee.com.br/Lp4HfBWOh",
         "ref": {
@@ -1073,14 +1073,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 31,93",
         "originalPrice": "R$ 118,26",
         "discount": 73,
-        "checkedAt": "2026-12-22T13:46:41-03:00",
+        "checkedAt": "2026-12-22T18:57:57-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "cabo usb c",
         "title": "Cabo Carregador Carregamento Rápido Redondo 4 em 1 USB Tipo C Para Tipo C iP Silicone",
-        "sales": 9847,
+        "sales": 9765,
         "image": "https://cf.shopee.com.br/file/br-11134207-820mc-msb0ur82aghz80",
         "url": "https://s.shopee.com.br/6fj7pIwD6g",
         "ref": {
@@ -1090,7 +1090,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 39,79",
         "originalPrice": "R$ 81,20",
         "discount": 51,
-        "checkedAt": "2026-12-22T13:46:43-03:00",
+        "checkedAt": "2026-12-22T18:57:58-03:00",
         "niche": "eletronicos"
       },
       {
@@ -1114,7 +1114,7 @@ window.BIGODE_OFFERS = {
         "source": "Shopee",
         "category": "caixa de som bluetooth",
         "title": "Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006",
-        "sales": 3767,
+        "sales": 3787,
         "image": "https://cf.shopee.com.br/file/sg-11134201-8260z-mkcuz65ruigy31",
         "url": "https://s.shopee.com.br/W8UTx2pu8",
         "ref": {
@@ -1124,14 +1124,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 31,96",
         "originalPrice": "R$ 62,67",
         "discount": 49,
-        "checkedAt": "2026-12-22T13:46:45-03:00",
+        "checkedAt": "2026-12-22T18:58:00-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "smartwatch",
         "title": "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Recebe",
-        "sales": 3277,
+        "sales": 3321,
         "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mpp5kpuip537a4",
         "url": "https://s.shopee.com.br/4qHTdv8TUS",
         "ref": {
@@ -1141,14 +1141,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 52,99",
         "originalPrice": "R$ 189,25",
         "discount": 72,
-        "checkedAt": "2026-12-22T13:46:46-03:00",
+        "checkedAt": "2026-12-22T18:58:02-03:00",
         "niche": "eletronicos"
       },
       {
         "source": "Shopee",
         "category": "controle gamer",
         "title": "Suporte Gamer Porta Controle Videogame Para Ps4 Xbox Ps5 Fone de Ouvido Headset",
-        "sales": 1221,
+        "sales": 1224,
         "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mlveq5qwu39je0",
         "url": "https://s.shopee.com.br/9pg9doj6WX",
         "ref": {
@@ -1158,14 +1158,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 14,97",
         "originalPrice": "R$ 27,72",
         "discount": 46,
-        "checkedAt": "2026-12-22T13:46:47-03:00",
+        "checkedAt": "2026-12-22T18:58:03-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "headset gamer",
         "title": "Fones de Ouvido gamer Bluetooth Com Microfone",
-        "sales": 2592,
+        "sales": 2615,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lripszu6ku907c",
         "url": "https://s.shopee.com.br/3LSftrPmdH",
         "ref": {
@@ -1175,14 +1175,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,88",
         "originalPrice": "R$ 29,97",
         "discount": 37,
-        "checkedAt": "2026-12-22T13:46:49-03:00",
+        "checkedAt": "2026-12-22T18:58:04-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "mouse gamer",
         "title": "MousePad Grande Rosa Desk Pad Couro Gamer Office",
-        "sales": 2961,
+        "sales": 2917,
         "image": "https://cf.shopee.com.br/file/sg-11134201-82602-mmdcdzfop4oy2e",
         "url": "https://s.shopee.com.br/2BGiVid1aa",
         "ref": {
@@ -1192,14 +1192,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,89",
         "originalPrice": "R$ 41,78",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:46:50-03:00",
+        "checkedAt": "2026-12-22T18:58:05-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "teclado gamer",
         "title": "Kit Mobilador Completo Teclado Mouse Gamer Rgb Mouse Pad Hub Tipo c Tripe",
-        "sales": 2231,
+        "sales": 2261,
         "image": "https://cf.shopee.com.br/file/br-11134207-820le-mnwytrtoaeis3d",
         "url": "https://s.shopee.com.br/2VtYuKbkug",
         "ref": {
@@ -1209,14 +1209,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 61,99",
         "originalPrice": "R$ 110,70",
         "discount": 44,
-        "checkedAt": "2026-12-22T13:46:51-03:00",
+        "checkedAt": "2026-12-22T18:58:06-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "mousepad gamer",
         "title": "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável Antiderrapante",
-        "sales": 1212,
+        "sales": 1184,
         "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz5o43odp1ha5",
         "url": "https://s.shopee.com.br/1LhbWBgCHV",
         "ref": {
@@ -1226,14 +1226,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,56",
         "originalPrice": "R$ 39,92",
         "discount": 51,
-        "checkedAt": "2026-12-22T13:46:52-03:00",
+        "checkedAt": "2026-12-22T18:58:07-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "suporte controle",
         "title": "Esteiras Suporte Porta Copos Braço Sofá Apoio Cerveja Controle",
-        "sales": 3734,
+        "sales": 3763,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mddf4cp576rlde",
         "url": "https://s.shopee.com.br/6fj7rzv9wg",
         "ref": {
@@ -1243,7 +1243,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,90",
         "originalPrice": "R$ 32,62",
         "discount": 39,
-        "checkedAt": "2026-12-22T13:46:53-03:00",
+        "checkedAt": "2026-12-22T18:58:08-03:00",
         "niche": "games"
       },
       {
@@ -1267,7 +1267,7 @@ window.BIGODE_OFFERS = {
         "source": "Shopee",
         "category": "controle gamer",
         "title": "Controle Xbox 360 Sem Fio Wireless para PC PS3 Android Joystick Gamer Ergonômico com",
-        "sales": 1129,
+        "sales": 1098,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7rdvq-mdnf0t4fv6fp2b",
         "url": "https://s.shopee.com.br/4VedI0GbAK",
         "ref": {
@@ -1277,14 +1277,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 70,99",
         "originalPrice": "R$ 139,20",
         "discount": 49,
-        "checkedAt": "2026-12-22T13:46:56-03:00",
+        "checkedAt": "2026-12-22T18:58:11-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "headset gamer",
         "title": "Fone Sem Fio Bluetooth 5.3 Gamer Estéreo Touch Case M90 Pro - TOPMIX",
-        "sales": 1611,
+        "sales": 1557,
         "image": "https://cf.shopee.com.br/file/sg-11134201-820mh-mng5tsui4v0jc1",
         "url": "https://s.shopee.com.br/3B9FhYQPyG",
         "ref": {
@@ -1294,14 +1294,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,99",
         "originalPrice": "R$ 80,73",
         "discount": 74,
-        "checkedAt": "2026-12-22T13:46:57-03:00",
+        "checkedAt": "2026-12-22T18:58:12-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "mouse gamer",
         "title": "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Gamer Setup",
-        "sales": 3130,
+        "sales": 3124,
         "image": "https://cf.shopee.com.br/file/br-11134207-820li-mlfcjdzl6ryf41",
         "url": "https://s.shopee.com.br/20xIJPdevZ",
         "ref": {
@@ -1311,14 +1311,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,89",
         "originalPrice": "R$ 36,11",
         "discount": 56,
-        "checkedAt": "2026-12-22T13:46:58-03:00",
+        "checkedAt": "2026-12-22T18:58:13-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "teclado gamer",
         "title": "Kit Gamer Teclado Semi Mecânico + Mouse 2400dpi Usb Rgb Iluminado Jogos Pc",
-        "sales": 806,
+        "sales": 765,
         "image": "https://cf.shopee.com.br/file/sg-11134201-8259c-muhwpxj6xclm6a",
         "url": "https://s.shopee.com.br/1qds76eIGc",
         "ref": {
@@ -1328,24 +1328,24 @@ window.BIGODE_OFFERS = {
         "price": "R$ 98,99",
         "originalPrice": "",
         "discount": 0,
-        "checkedAt": "2026-12-22T13:46:59-03:00",
+        "checkedAt": "2026-12-22T18:58:15-03:00",
         "niche": "games"
       },
       {
         "source": "Shopee",
         "category": "mousepad gamer",
         "title": "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade Red Girl",
-        "sales": 2035,
+        "sales": 2067,
         "image": "https://cf.shopee.com.br/file/br-11134207-820l6-murqr7kx36df0f",
         "url": "https://s.shopee.com.br/3Vm66AXwsy",
         "ref": {
           "shopId": "473616631",
           "itemId": "43050661409"
         },
-        "price": "R$ 64,58",
-        "originalPrice": "R$ 99,35",
-        "discount": 35,
-        "checkedAt": "2026-12-22T13:47:00-03:00",
+        "price": "R$ 63,48",
+        "originalPrice": "R$ 99,19",
+        "discount": 36,
+        "checkedAt": "2026-12-22T18:58:16-03:00",
         "niche": "games"
       },
       {
@@ -1355,14 +1355,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,98",
         "originalPrice": "R$ 49,95",
         "discount": 60,
-        "sales": 15351,
+        "sales": 15402,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
         "url": "https://s.shopee.com.br/6q2DEGbggG",
         "ref": {
           "shopId": "771750144",
           "itemId": "21797631048"
         },
-        "checkedAt": "2026-12-22T13:47:02-03:00",
+        "checkedAt": "2026-12-22T18:58:17-03:00",
         "niche": "casa"
       },
       {
@@ -1372,14 +1372,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 34,98",
         "originalPrice": "R$ 60,31",
         "discount": 42,
-        "sales": 12742,
+        "sales": 12530,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
         "url": "https://s.shopee.com.br/9fMPyoIb5i",
         "ref": {
           "shopId": "1108921660",
           "itemId": "22192647025"
         },
-        "checkedAt": "2026-12-22T13:47:03-03:00",
+        "checkedAt": "2026-12-22T18:58:18-03:00",
         "niche": "casa"
       },
       {
@@ -1389,14 +1389,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 49,90",
         "originalPrice": "R$ 70,28",
         "discount": 29,
-        "sales": 31411,
+        "sales": 31011,
         "image": "https://cf.shopee.com.br/file/sg-11134201-824i5-meirt0lhhr0m31",
         "url": "https://s.shopee.com.br/6VPODSs8T2",
         "ref": {
           "shopId": "1023760886",
           "itemId": "22996121313"
         },
-        "checkedAt": "2026-12-22T13:47:04-03:00",
+        "checkedAt": "2026-12-22T18:58:19-03:00",
         "niche": "casa"
       },
       {
@@ -1406,21 +1406,21 @@ window.BIGODE_OFFERS = {
         "price": "R$ 11,45",
         "originalPrice": "R$ 42,41",
         "discount": 73,
-        "sales": 21623,
+        "sales": 21333,
         "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
         "url": "https://s.shopee.com.br/6fin1xcK1F",
         "ref": {
           "shopId": "629805123",
           "itemId": "22099046331"
         },
-        "checkedAt": "2026-12-22T13:47:05-03:00",
+        "checkedAt": "2026-12-22T18:58:20-03:00",
         "niche": "casa"
       },
       {
         "source": "Shopee",
         "category": "sapateira",
         "title": "Sapateira com 9 Prateleiras 9 andares para Organizar Sapatos Calçados Chinelo Roupa",
-        "sales": 2915,
+        "sales": 2809,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7rdx6-mdnxzqpbt4kqdd",
         "url": "https://s.shopee.com.br/7fbf19Rwii",
         "ref": {
@@ -1430,31 +1430,31 @@ window.BIGODE_OFFERS = {
         "price": "R$ 49,99",
         "originalPrice": "R$ 99,98",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:47:06-03:00",
+        "checkedAt": "2026-12-22T18:58:22-03:00",
         "niche": "casa"
       },
       {
         "source": "Shopee",
         "category": "jogo de lencol",
         "title": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen",
-        "sales": 62324,
+        "sales": 60800,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
         "url": "https://s.shopee.com.br/3g5WFo3Ah2",
         "ref": {
           "shopId": "313660590",
           "itemId": "22893738408"
         },
-        "price": "R$ 12,79",
-        "originalPrice": "R$ 49,19",
-        "discount": 74,
-        "checkedAt": "2026-12-22T13:47:07-03:00",
+        "price": "R$ 14,89",
+        "originalPrice": "R$ 49,63",
+        "discount": 70,
+        "checkedAt": "2026-12-22T18:58:23-03:00",
         "niche": "casa"
       },
       {
         "source": "Shopee",
         "category": "toalha de banho",
         "title": "Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem",
-        "sales": 2606,
+        "sales": 2333,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8",
         "url": "https://s.shopee.com.br/3qOwS7OXFg",
         "ref": {
@@ -1464,14 +1464,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 19,89",
         "originalPrice": "R$ 45,20",
         "discount": 56,
-        "checkedAt": "2026-12-22T13:47:08-03:00",
+        "checkedAt": "2026-12-22T18:58:24-03:00",
         "niche": "casa"
       },
       {
         "source": "Shopee",
         "category": "jogo de panelas",
         "title": "Jogo de Panelas Caçarolas Alumínio 3 Peças com Tampa 5L 6L 8L Feijoada Caldos",
-        "sales": 2383,
+        "sales": 2336,
         "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mtcupuumjev612",
         "url": "https://s.shopee.com.br/20xIJRhO8q",
         "ref": {
@@ -1481,14 +1481,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 99,90",
         "originalPrice": "R$ 120,36",
         "discount": 17,
-        "checkedAt": "2026-12-22T13:47:10-03:00",
+        "checkedAt": "2026-12-22T18:58:25-03:00",
         "niche": "casa"
       },
       {
         "source": "Shopee",
         "category": "porta tempero",
         "title": "Pote Porta Temperos Porta Condimentos com 4 conchas. Organizador com 4 divisórias",
-        "sales": 2625,
+        "sales": 2604,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcwe3of1dedd78",
         "url": "https://s.shopee.com.br/7KyocYxg3V",
         "ref": {
@@ -1498,14 +1498,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 13,89",
         "originalPrice": "R$ 15,97",
         "discount": 13,
-        "checkedAt": "2026-12-22T13:47:11-03:00",
+        "checkedAt": "2026-12-22T18:58:26-03:00",
         "niche": "casa"
       },
       {
         "source": "Shopee",
         "category": "garrafa termica",
         "title": "ROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304 Grande Capacidade com 2 Formas de Beber",
-        "sales": 5987,
+        "sales": 6127,
         "image": "https://cf.shopee.com.br/file/br-11134207-820m6-muvpgy6h648z59",
         "url": "https://s.shopee.com.br/114l7c7C3H",
         "ref": {
@@ -1515,14 +1515,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 44,99",
         "originalPrice": "R$ 99,98",
         "discount": 55,
-        "checkedAt": "2026-12-22T13:47:12-03:00",
+        "checkedAt": "2026-12-22T18:58:27-03:00",
         "niche": "casa"
       },
       {
         "source": "Shopee",
         "category": "utensilios cozinha",
         "title": "Jogo Completo de Utensílios de Cozinha de Silicone Itens Essenciais para sua Casa KITC/12",
-        "sales": 1997,
+        "sales": 1880,
         "image": "https://cf.shopee.com.br/file/sg-11134201-8261g-mk1iwuywbjlz8d",
         "url": "https://s.shopee.com.br/6L6HTQ40Wl",
         "ref": {
@@ -1532,14 +1532,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 34,98",
         "originalPrice": "R$ 68,59",
         "discount": 49,
-        "checkedAt": "2026-12-22T13:47:13-03:00",
+        "checkedAt": "2026-12-22T18:58:28-03:00",
         "niche": "casa"
       },
       {
         "source": "Shopee",
         "category": "sapateira",
         "title": "Sapateira Retrátil Inclinável 3 Portas Basculantes Organizador Multiuso Puxador Cava-Para",
-        "sales": 2611,
+        "sales": 2568,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mswo7d5jshs5b7",
         "url": "https://s.shopee.com.br/5LDkErapSM",
         "ref": {
@@ -1549,7 +1549,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 219,99",
         "originalPrice": "R$ 399,98",
         "discount": 45,
-        "checkedAt": "2026-12-22T13:47:14-03:00",
+        "checkedAt": "2026-12-22T18:58:30-03:00",
         "niche": "casa"
       },
       {
@@ -1559,21 +1559,21 @@ window.BIGODE_OFFERS = {
         "price": "R$ 79,90",
         "originalPrice": "R$ 128,87",
         "discount": 38,
-        "sales": 12221,
+        "sales": 12312,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mt45q21kcvt09d",
         "url": "https://s.shopee.com.br/4qHADyj49P",
         "ref": {
           "shopId": "1860098702",
           "itemId": "58264684239"
         },
-        "checkedAt": "2026-12-22T13:47:15-03:00",
+        "checkedAt": "2026-12-22T18:58:31-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "kit skincare",
         "title": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
-        "sales": 12883,
+        "sales": 12737,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
         "url": "https://s.shopee.com.br/3B9FeuML3U",
         "ref": {
@@ -1583,14 +1583,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 66,32",
         "originalPrice": "R$ 82,90",
         "discount": 20,
-        "checkedAt": "2026-12-22T13:47:17-03:00",
+        "checkedAt": "2026-12-22T18:58:32-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "perfume",
         "title": "Trio Perfume Masculino 300ml | 211 For Men + Gold Milion + Selvage 100ml Cada",
-        "sales": 6828,
+        "sales": 6647,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mseg92p4be2s92",
         "url": "https://s.shopee.com.br/5LDjb5Bstl",
         "ref": {
@@ -1600,14 +1600,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 35,90",
         "originalPrice": "R$ 39,89",
         "discount": 10,
-        "checkedAt": "2026-12-22T13:47:18-03:00",
+        "checkedAt": "2026-12-22T18:58:33-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "protetor solar",
         "title": "Protetor Solar Facial Hidrabene FPS 70 Toque Seco - 50g",
-        "sales": 27592,
+        "sales": 28741,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mvp0dwbgkl4we0",
         "url": "https://s.shopee.com.br/3g5WFpKR2X",
         "ref": {
@@ -1617,14 +1617,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 29,90",
         "originalPrice": "R$ 36,91",
         "discount": 19,
-        "checkedAt": "2026-12-22T13:47:19-03:00",
+        "checkedAt": "2026-12-22T18:58:34-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "maquiagem",
         "title": "BB CreamBase/Corretivo com Esponja com Formato de Cogumelo Base Clareador Maquiagem Creme",
-        "sales": 28133,
+        "sales": 28488,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jvmgodmffube",
         "url": "https://s.shopee.com.br/6AmrEQxNpN",
         "ref": {
@@ -1634,7 +1634,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 27,59",
         "originalPrice": "R$ 35,37",
         "discount": 22,
-        "checkedAt": "2026-12-22T13:47:20-03:00",
+        "checkedAt": "2026-12-22T18:58:35-03:00",
         "niche": "beleza"
       },
       {
@@ -1658,7 +1658,7 @@ window.BIGODE_OFFERS = {
         "source": "Shopee",
         "category": "hidratante corporal",
         "title": "NIVEA Creme Hidratante Lata 145g",
-        "sales": 7835,
+        "sales": 7711,
         "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-meeb6o4j241s19",
         "url": "https://s.shopee.com.br/4fy3RgT0jx",
         "ref": {
@@ -1668,14 +1668,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 39,99",
         "originalPrice": "R$ 52,62",
         "discount": 24,
-        "checkedAt": "2026-12-22T13:47:22-03:00",
+        "checkedAt": "2026-12-22T18:58:38-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "serum facial",
         "title": "Sérum Mix-01：Reduz poros e oleosidade, clareia manchas",
-        "sales": 4990,
+        "sales": 5002,
         "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mq2ga1jkrocgae",
         "url": "https://s.shopee.com.br/5qA0ppgAWi",
         "ref": {
@@ -1685,14 +1685,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 34,88",
         "originalPrice": "R$ 158,55",
         "discount": 78,
-        "checkedAt": "2026-12-22T13:47:23-03:00",
+        "checkedAt": "2026-12-22T18:58:40-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "chapinha",
         "title": "Escova Barba Chapinha Modelador Pente Portatil Para Cabelo Masculino Pente Eletrico",
-        "sales": 8043,
+        "sales": 6940,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnsm3i25f2jt04",
         "url": "https://s.shopee.com.br/9zzZPYagQQ",
         "ref": {
@@ -1702,14 +1702,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 16,99",
         "originalPrice": "R$ 29,81",
         "discount": 43,
-        "checkedAt": "2026-12-22T13:47:25-03:00",
+        "checkedAt": "2026-12-22T18:58:41-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "kit skincare",
         "title": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
-        "sales": 8523,
+        "sales": 8366,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
         "url": "https://s.shopee.com.br/30ppSbMyOT",
         "ref": {
@@ -1719,31 +1719,31 @@ window.BIGODE_OFFERS = {
         "price": "R$ 34,90",
         "originalPrice": "R$ 57,21",
         "discount": 39,
-        "checkedAt": "2026-12-22T13:47:26-03:00",
+        "checkedAt": "2026-12-22T18:58:42-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "perfume",
         "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-        "sales": 12730,
+        "sales": 12724,
         "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
         "url": "https://s.shopee.com.br/3B9F2ggYQR",
         "ref": {
           "shopId": "1295467768",
           "itemId": "22094238842"
         },
-        "price": "R$ 17,70",
-        "originalPrice": "R$ 40,23",
-        "discount": 56,
-        "checkedAt": "2026-12-22T13:47:27-03:00",
+        "price": "R$ 25,90",
+        "originalPrice": "R$ 39,85",
+        "discount": 35,
+        "checkedAt": "2026-12-22T18:58:43-03:00",
         "niche": "beleza"
       },
       {
         "source": "Shopee",
         "category": "protetor solar",
         "title": "Protetor Solar Facial L'Oréal Paris Solar Expertise Efeito Make-Up FPS 70 - 30g",
-        "sales": 11443,
+        "sales": 11291,
         "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mpjgwmltkzy87b",
         "url": "https://s.shopee.com.br/1qds4Sw8xf",
         "ref": {
@@ -1753,7 +1753,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 48,90",
         "originalPrice": "R$ 61,12",
         "discount": 20,
-        "checkedAt": "2026-12-22T13:47:28-03:00",
+        "checkedAt": "2026-12-22T18:58:44-03:00",
         "niche": "beleza"
       },
       {
@@ -1763,21 +1763,21 @@ window.BIGODE_OFFERS = {
         "price": "R$ 10,98",
         "originalPrice": "R$ 29,68",
         "discount": 63,
-        "sales": 3161,
+        "sales": 3057,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7repa-mdv3544s8w65bd",
         "url": "https://s.shopee.com.br/9V2zmcuU03",
         "ref": {
           "shopId": "1439190466",
           "itemId": "18599879164"
         },
-        "checkedAt": "2026-12-22T13:47:29-03:00",
+        "checkedAt": "2026-12-22T18:58:45-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "tenis corrida",
         "title": "Tênis de corrida, sola de borracha, parte superior em tecido de malha, unissex, tamanho",
-        "sales": 3439,
+        "sales": 3432,
         "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-msqvigqau9ze31",
         "url": "https://s.shopee.com.br/9pg9dsLURd",
         "ref": {
@@ -1787,14 +1787,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 56,99",
         "originalPrice": "R$ 139,00",
         "discount": 59,
-        "checkedAt": "2026-12-22T13:47:30-03:00",
+        "checkedAt": "2026-12-22T18:58:46-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "legging academia",
         "title": "Froog Calça Legging Feminina Roupa de Academia com Bolso +Zero Transparência +Cintura",
-        "sales": 7339,
+        "sales": 7401,
         "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mt4m2bpslcskae",
         "url": "https://s.shopee.com.br/9zzZqBXdsR",
         "ref": {
@@ -1804,14 +1804,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 49,99",
         "originalPrice": "R$ 138,86",
         "discount": 64,
-        "checkedAt": "2026-12-22T13:47:32-03:00",
+        "checkedAt": "2026-12-22T18:58:48-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "garrafa academia",
         "title": "Garrafa Térmica Alça Academia Inox 350ml/600ml/800ml/1000ml",
-        "sales": 3327,
+        "sales": 3260,
         "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mp9r35av9wjq14",
         "url": "https://s.shopee.com.br/1CDvmB057",
         "ref": {
@@ -1821,14 +1821,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 37,98",
         "originalPrice": "R$ 48,69",
         "discount": 22,
-        "checkedAt": "2026-12-22T13:47:33-03:00",
+        "checkedAt": "2026-12-22T18:58:49-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "elastico exercicio",
         "title": "Elástico Extensor de Exercícios Pull Reducer Multi Função Academia Em Casa Uso",
-        "sales": 6130,
+        "sales": 6033,
         "image": "https://cf.shopee.com.br/file/br-11134207-820la-moeclyshz4sm99",
         "url": "https://s.shopee.com.br/50att0D9l3",
         "ref": {
@@ -1838,14 +1838,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 25,00",
         "originalPrice": "R$ 80,65",
         "discount": 69,
-        "checkedAt": "2026-12-22T13:47:34-03:00",
+        "checkedAt": "2026-12-22T18:58:50-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "corda de pular",
         "title": "Corda De Pular Profissional Ajustavel Crossfit Malhar Academia Exercício em Casa",
-        "sales": 2431,
+        "sales": 2455,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5hs0m8ec8lh30",
         "url": "https://s.shopee.com.br/6AmrH9QAzr",
         "ref": {
@@ -1855,14 +1855,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 13,99",
         "originalPrice": "R$ 29,77",
         "discount": 53,
-        "checkedAt": "2026-12-22T13:47:35-03:00",
+        "checkedAt": "2026-12-22T18:58:51-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "tapete yoga",
         "title": "Colchonete Academia EVA 100x50cm Tapete Yoga Pilates Fitness",
-        "sales": 8351,
+        "sales": 8335,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mtdx6pha9iip4f",
         "url": "https://s.shopee.com.br/3Vm66FrvZx",
         "ref": {
@@ -1872,14 +1872,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,98",
         "originalPrice": "R$ 30,85",
         "discount": 32,
-        "checkedAt": "2026-12-22T13:47:36-03:00",
+        "checkedAt": "2026-12-22T18:58:52-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "luva academia",
         "title": "Par De Luva Para Academia Neoprene Treino Musculação Feminina Masculina",
-        "sales": 1970,
+        "sales": 1931,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7rcew-ls7b25owj8ui43",
         "url": "https://s.shopee.com.br/7fbf3uov8z",
         "ref": {
@@ -1889,14 +1889,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,90",
         "originalPrice": "R$ 21,49",
         "discount": 26,
-        "checkedAt": "2026-12-22T13:47:37-03:00",
+        "checkedAt": "2026-12-22T18:58:53-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "pochete corrida",
         "title": "Pochete Corrida Celular Esportiva Sem Volume Compacta Leve Impermeável Porta Celular",
-        "sales": 1137,
+        "sales": 1084,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mnhru8m7vmrk23",
         "url": "https://s.shopee.com.br/2qWPJ1CXKc",
         "ref": {
@@ -1906,14 +1906,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 10,89",
         "originalPrice": "R$ 49,50",
         "discount": 78,
-        "checkedAt": "2026-12-22T13:47:38-03:00",
+        "checkedAt": "2026-12-22T18:58:54-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "tenis corrida",
         "title": "Tênis Feminino Esportivo Academia Treino Caminhada Corrida Envio Rápido",
-        "sales": 4460,
+        "sales": 4407,
         "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mq94rs8p9d6q4b",
         "url": "https://s.shopee.com.br/9Kjt2xNOSY",
         "ref": {
@@ -1923,14 +1923,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 39,95",
         "originalPrice": "R$ 110,97",
         "discount": 64,
-        "checkedAt": "2026-12-22T13:47:40-03:00",
+        "checkedAt": "2026-12-22T18:58:55-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "legging academia",
         "title": "Calça Legging Canelada Premium de Cintura Alta Sem Costura Academia Feminina Elástica e",
-        "sales": 4699,
+        "sales": 4669,
         "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mlphu75k4mpw72",
         "url": "https://s.shopee.com.br/9pg9dsYHDQ",
         "ref": {
@@ -1940,14 +1940,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 47,32",
         "originalPrice": "R$ 80,20",
         "discount": 41,
-        "checkedAt": "2026-12-22T13:47:41-03:00",
+        "checkedAt": "2026-12-22T18:58:57-03:00",
         "niche": "fitness"
       },
       {
         "source": "Shopee",
         "category": "garrafa academia",
         "title": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
-        "sales": 5378,
+        "sales": 5347,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
         "url": "https://s.shopee.com.br/W8UWh964E",
         "ref": {
@@ -1957,7 +1957,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 27,98",
         "originalPrice": "R$ 116,58",
         "discount": 76,
-        "checkedAt": "2026-12-22T13:47:42-03:00",
+        "checkedAt": "2026-12-22T18:58:58-03:00",
         "niche": "fitness"
       },
       {
@@ -1967,14 +1967,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 28,99",
         "originalPrice": "R$ 87,85",
         "discount": 67,
-        "sales": 14155,
+        "sales": 13972,
         "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
         "url": "https://s.shopee.com.br/906jBrnwlc",
         "ref": {
           "shopId": "832036467",
           "itemId": "22892833180"
         },
-        "checkedAt": "2026-12-22T13:47:43-03:00",
+        "checkedAt": "2026-12-22T18:58:59-03:00",
         "niche": "ferramentas"
       },
       {
@@ -1984,14 +1984,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 120,99",
         "originalPrice": "R$ 252,06",
         "discount": 52,
-        "sales": 6176,
+        "sales": 5964,
         "image": "https://cf.shopee.com.br/file/sg-11134201-823oc-moipjw1uysr064",
         "url": "https://s.shopee.com.br/6AmXo1W0ay",
         "ref": {
           "shopId": "1459307687",
           "itemId": "21799836330"
         },
-        "checkedAt": "2026-12-22T13:47:44-03:00",
+        "checkedAt": "2026-12-22T18:59:00-03:00",
         "niche": "ferramentas"
       },
       {
@@ -2001,21 +2001,21 @@ window.BIGODE_OFFERS = {
         "price": "R$ 58,99",
         "originalPrice": "R$ 140,45",
         "discount": 58,
-        "sales": 7435,
+        "sales": 6883,
         "image": "https://cf.shopee.com.br/file/sg-11134201-81zvz-mig6w6yij1fmb5",
         "url": "https://s.shopee.com.br/4fxk1IoWVN",
         "ref": {
           "shopId": "1459307687",
           "itemId": "18199657078"
         },
-        "checkedAt": "2026-12-22T13:47:45-03:00",
+        "checkedAt": "2026-12-22T18:59:01-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "parafusadeira",
         "title": "Kit Parafusadeira Elétrica/Furadeira 48 Peças À Bateria Sem Fio Carregador Usb Portátil",
-        "sales": 2264,
+        "sales": 2359,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md1js8nzgjr517",
         "url": "https://s.shopee.com.br/1gKRsEGomT",
         "ref": {
@@ -2025,14 +2025,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 38,99",
         "originalPrice": "R$ 81,23",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:47:46-03:00",
+        "checkedAt": "2026-12-22T18:59:02-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "jogo de chaves",
         "title": "Jogo Chaves De Fenda Precisão Com 115 peças 1 Kit Ferramentas P/ Manutenção Celular",
-        "sales": 2546,
+        "sales": 2460,
         "image": "https://cf.shopee.com.br/file/sg-11134201-8257t-ms7c4j0v7gueac",
         "url": "https://s.shopee.com.br/20xIGpXxo7",
         "ref": {
@@ -2042,14 +2042,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 27,99",
         "originalPrice": "R$ 50,89",
         "discount": 45,
-        "checkedAt": "2026-12-22T13:47:48-03:00",
+        "checkedAt": "2026-12-22T18:59:04-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "compressor de ar portatil",
         "title": "Compressor de Ar Portátil 4 em 1 Sem Fio + Auxiliar de Partida + Power Bank + Lanterna",
-        "sales": 2164,
+        "sales": 2033,
         "image": "https://cf.shopee.com.br/file/br-11134207-820le-mlz1bgcccop350",
         "url": "https://s.shopee.com.br/7fbf1GGSKe",
         "ref": {
@@ -2059,14 +2059,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 179,99",
         "originalPrice": "R$ 461,51",
         "discount": 61,
-        "checkedAt": "2026-12-22T13:47:49-03:00",
+        "checkedAt": "2026-12-22T18:59:05-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "aspirador automotivo",
         "title": "Mini Aspirador De pó Portátil Automotivo e Casa Potente Recarregável",
-        "sales": 2494,
+        "sales": 2036,
         "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mlcl5xgwbp530f",
         "url": "https://s.shopee.com.br/4fy3Rjjk2x",
         "ref": {
@@ -2076,14 +2076,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 28,81",
         "originalPrice": "R$ 99,34",
         "discount": 71,
-        "checkedAt": "2026-12-22T13:47:50-03:00",
+        "checkedAt": "2026-12-22T18:59:06-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "trena",
         "title": "Nível Laser Profissional Trena Level Pro3 Estágios Nivelador",
-        "sales": 475,
+        "sales": 438,
         "image": "https://cf.shopee.com.br/file/6db2441eebb54313022d7258d68df270",
         "url": "https://s.shopee.com.br/4LLD37yLa6",
         "ref": {
@@ -2093,14 +2093,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 26,99",
         "originalPrice": "R$ 69,21",
         "discount": 61,
-        "checkedAt": "2026-12-22T13:47:51-03:00",
+        "checkedAt": "2026-12-22T18:59:07-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "kit ferramentas",
         "title": "Kit Ferramenta Chave Magnética Precisão 24 Peças Pequenos Reparos Iphone Android Pc",
-        "sales": 4976,
+        "sales": 4878,
         "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnt2v53wp64n47",
         "url": "https://s.shopee.com.br/9fMjOvmMXl",
         "ref": {
@@ -2110,14 +2110,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,50",
         "originalPrice": "R$ 25,00",
         "discount": 38,
-        "checkedAt": "2026-12-22T13:47:52-03:00",
+        "checkedAt": "2026-12-22T18:59:08-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "lanterna led",
         "title": "Lanterna LED Forte Super Potente 1500m Recarregável USB Portátil Ultra Brilhante 4 Modos",
-        "sales": 4285,
+        "sales": 3975,
         "image": "https://cf.shopee.com.br/file/sg-11134201-7rd69-lup3osl1sbz91b",
         "url": "https://s.shopee.com.br/AAIzzr6wFv",
         "ref": {
@@ -2127,14 +2127,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,49",
         "originalPrice": "R$ 63,76",
         "discount": 71,
-        "checkedAt": "2026-12-22T13:47:53-03:00",
+        "checkedAt": "2026-12-22T18:59:10-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "suporte celular carro",
         "title": "Suporte Magnético Forte Para Telefone Carro 360 ° Design Dobrável Vácuo",
-        "sales": 3479,
+        "sales": 3440,
         "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mtjagn536ayqc2",
         "url": "https://s.shopee.com.br/6L6HQoczch",
         "ref": {
@@ -2144,14 +2144,14 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,99",
         "originalPrice": "R$ 39,98",
         "discount": 60,
-        "checkedAt": "2026-12-22T13:47:55-03:00",
+        "checkedAt": "2026-12-22T18:59:11-03:00",
         "niche": "ferramentas"
       },
       {
         "source": "Shopee",
         "category": "parafusadeira",
         "title": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
-        "sales": 5732,
+        "sales": 6159,
         "image": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
         "url": "https://s.shopee.com.br/2VtYrkIvhE",
         "ref": {
@@ -2161,7 +2161,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 158,22",
         "originalPrice": "R$ 243,42",
         "discount": 35,
-        "checkedAt": "2026-12-22T13:47:56-03:00",
+        "checkedAt": "2026-12-22T18:59:12-03:00",
         "niche": "ferramentas"
       }
     ],
@@ -2179,7 +2179,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005007739555426"
         },
-        "checkedAt": "2026-12-22T13:46:37-03:00",
+        "checkedAt": "2026-12-22T18:57:50-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2195,7 +2195,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005008850261694"
         },
-        "checkedAt": "2026-12-22T13:46:38-03:00",
+        "checkedAt": "2026-12-22T18:57:52-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2211,7 +2211,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 55,17",
         "originalPrice": "R$ 148,51",
         "discount": 63,
-        "checkedAt": "2026-12-22T13:46:43-03:00",
+        "checkedAt": "2026-12-22T18:57:54-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2227,7 +2227,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 8,99",
         "originalPrice": "R$ 18,73",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:46:54-03:00",
+        "checkedAt": "2026-12-22T18:57:55-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2243,7 +2243,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 138,59",
         "originalPrice": "R$ 277,18",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:46:59-03:00",
+        "checkedAt": "2026-12-22T18:57:57-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2259,7 +2259,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 248,59",
         "originalPrice": "R$ 613,12",
         "discount": 59,
-        "checkedAt": "2026-12-22T13:47:10-03:00",
+        "checkedAt": "2026-12-22T18:57:58-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2275,7 +2275,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 33,72",
         "originalPrice": "R$ 43,99",
         "discount": 23,
-        "checkedAt": "2026-12-22T13:47:21-03:00",
+        "checkedAt": "2026-12-22T18:58:03-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2291,7 +2291,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 329,75",
         "originalPrice": "R$ 659,49",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:47:26-03:00",
+        "checkedAt": "2026-12-22T18:58:04-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2307,7 +2307,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 17,47",
         "originalPrice": "R$ 42,19",
         "discount": 59,
-        "checkedAt": "2026-12-22T13:47:27-03:00",
+        "checkedAt": "2026-12-22T18:58:09-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2323,7 +2323,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 22,99",
         "originalPrice": "R$ 47,90",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:47:39-03:00",
+        "checkedAt": "2026-12-22T18:58:14-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2339,7 +2339,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 38,99",
         "originalPrice": "R$ 77,94",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:47:40-03:00",
+        "checkedAt": "2026-12-22T18:58:16-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2355,7 +2355,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 58,39",
         "originalPrice": "R$ 121,65",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:47:42-03:00",
+        "checkedAt": "2026-12-22T18:58:17-03:00",
         "niche": "eletronicos"
       },
       {
@@ -2371,7 +2371,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 135,38",
         "originalPrice": "R$ 429,21",
         "discount": 68,
-        "checkedAt": "2026-12-22T13:47:43-03:00",
+        "checkedAt": "2026-12-22T18:58:19-03:00",
         "niche": "games"
       },
       {
@@ -2387,7 +2387,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 38,29",
         "originalPrice": "R$ 83,24",
         "discount": 54,
-        "checkedAt": "2026-12-22T13:47:45-03:00",
+        "checkedAt": "2026-12-22T18:58:20-03:00",
         "niche": "games"
       },
       {
@@ -2403,7 +2403,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 24,49",
         "originalPrice": "R$ 48,02",
         "discount": 49,
-        "checkedAt": "2026-12-22T13:47:47-03:00",
+        "checkedAt": "2026-12-22T18:58:25-03:00",
         "niche": "games"
       },
       {
@@ -2419,7 +2419,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 271,52",
         "originalPrice": "R$ 543,03",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:47:48-03:00",
+        "checkedAt": "2026-12-22T18:58:27-03:00",
         "niche": "games"
       },
       {
@@ -2435,7 +2435,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 332,36",
         "originalPrice": "R$ 770,37",
         "discount": 57,
-        "checkedAt": "2026-12-22T13:47:53-03:00",
+        "checkedAt": "2026-12-22T18:58:28-03:00",
         "niche": "games"
       },
       {
@@ -2451,7 +2451,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 36,39",
         "originalPrice": "R$ 72,75",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:47:58-03:00",
+        "checkedAt": "2026-12-22T18:58:30-03:00",
         "niche": "games"
       },
       {
@@ -2467,7 +2467,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 34,81",
         "originalPrice": "R$ 72,51",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:48:02-03:00",
+        "checkedAt": "2026-12-22T18:58:31-03:00",
         "niche": "games"
       },
       {
@@ -2483,7 +2483,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 17,30",
         "originalPrice": "R$ 32,04",
         "discount": 46,
-        "checkedAt": "2026-12-22T13:48:04-03:00",
+        "checkedAt": "2026-12-22T18:58:36-03:00",
         "niche": "games"
       },
       {
@@ -2499,7 +2499,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 120,03",
         "originalPrice": "R$ 403,69",
         "discount": 70,
-        "checkedAt": "2026-12-22T13:48:05-03:00",
+        "checkedAt": "2026-12-22T18:58:38-03:00",
         "niche": "games"
       },
       {
@@ -2515,7 +2515,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,17",
         "originalPrice": "R$ 24,32",
         "discount": 17,
-        "checkedAt": "2026-12-22T13:48:10-03:00",
+        "checkedAt": "2026-12-22T18:58:40-03:00",
         "niche": "games"
       },
       {
@@ -2531,7 +2531,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 142,59",
         "originalPrice": "R$ 297,06",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:48:15-03:00",
+        "checkedAt": "2026-12-22T18:58:41-03:00",
         "niche": "games"
       },
       {
@@ -2563,7 +2563,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005011654082041"
         },
-        "checkedAt": "2026-12-22T13:48:21-03:00",
+        "checkedAt": "2026-12-22T18:59:07-03:00",
         "niche": "casa"
       },
       {
@@ -2579,7 +2579,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,89",
         "originalPrice": "R$ 41,71",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:48:33-03:00",
+        "checkedAt": "2026-12-22T18:59:08-03:00",
         "niche": "casa"
       },
       {
@@ -2595,7 +2595,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 20,60",
         "originalPrice": "R$ 41,19",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:48:34-03:00",
+        "checkedAt": "2026-12-22T18:59:13-03:00",
         "niche": "casa"
       },
       {
@@ -2611,7 +2611,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 215,50",
         "originalPrice": "R$ 430,98",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:48:35-03:00",
+        "checkedAt": "2026-12-22T18:59:14-03:00",
         "niche": "casa"
       },
       {
@@ -2627,7 +2627,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 9,99",
         "originalPrice": "R$ 20,81",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:48:40-03:00",
+        "checkedAt": "2026-12-22T18:59:26-03:00",
         "niche": "casa"
       },
       {
@@ -2643,7 +2643,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 9,79",
         "originalPrice": "R$ 19,52",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:48:42-03:00",
+        "checkedAt": "2026-12-22T18:59:27-03:00",
         "niche": "casa"
       },
       {
@@ -2659,7 +2659,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 13,69",
         "originalPrice": "R$ 13,92",
         "discount": 2,
-        "checkedAt": "2026-12-22T13:48:44-03:00",
+        "checkedAt": "2026-12-22T18:59:32-03:00",
         "niche": "casa"
       },
       {
@@ -2675,7 +2675,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 7,93",
         "originalPrice": "R$ 17,70",
         "discount": 55,
-        "checkedAt": "2026-12-22T13:48:45-03:00",
+        "checkedAt": "2026-12-22T18:59:33-03:00",
         "niche": "casa"
       },
       {
@@ -2723,7 +2723,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 15,49",
         "originalPrice": "R$ 30,99",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:49:03-03:00",
+        "checkedAt": "2026-12-22T19:00:00-03:00",
         "niche": "casa"
       },
       {
@@ -2739,7 +2739,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 22,99",
         "originalPrice": "R$ 47,90",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:49:04-03:00",
+        "checkedAt": "2026-12-22T19:00:05-03:00",
         "niche": "casa"
       },
       {
@@ -2755,7 +2755,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005012258533541"
         },
-        "checkedAt": "2026-12-22T13:49:06-03:00",
+        "checkedAt": "2026-12-22T19:00:10-03:00",
         "niche": "beleza"
       },
       {
@@ -2771,7 +2771,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 31,39",
         "originalPrice": "R$ 65,40",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:49:07-03:00",
+        "checkedAt": "2026-12-22T19:00:11-03:00",
         "niche": "beleza"
       },
       {
@@ -2787,7 +2787,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 12,69",
         "originalPrice": "R$ 25,36",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:49:12-03:00",
+        "checkedAt": "2026-12-22T19:00:13-03:00",
         "niche": "beleza"
       },
       {
@@ -2803,7 +2803,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 28,79",
         "originalPrice": "R$ 59,98",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:49:24-03:00",
+        "checkedAt": "2026-12-22T19:00:14-03:00",
         "niche": "beleza"
       },
       {
@@ -2819,7 +2819,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 38,60",
         "originalPrice": "R$ 77,21",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:49:25-03:00",
+        "checkedAt": "2026-12-22T19:00:16-03:00",
         "niche": "beleza"
       },
       {
@@ -2835,7 +2835,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 11,42",
         "originalPrice": "",
         "discount": 0,
-        "checkedAt": "2026-12-22T13:49:30-03:00",
+        "checkedAt": "2026-12-22T19:00:17-03:00",
         "niche": "beleza"
       },
       {
@@ -2851,7 +2851,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 21,18",
         "originalPrice": "R$ 42,36",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:49:35-03:00",
+        "checkedAt": "2026-12-22T19:00:19-03:00",
         "niche": "beleza"
       },
       {
@@ -2867,7 +2867,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 9,51",
         "originalPrice": "R$ 19,81",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:49:36-03:00",
+        "checkedAt": "2026-12-22T19:00:21-03:00",
         "niche": "beleza"
       },
       {
@@ -2883,7 +2883,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 17,99",
         "originalPrice": "R$ 39,98",
         "discount": 55,
-        "checkedAt": "2026-12-22T13:49:41-03:00",
+        "checkedAt": "2026-12-22T19:00:22-03:00",
         "niche": "beleza"
       },
       {
@@ -2899,7 +2899,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 11,91",
         "originalPrice": "R$ 38,41",
         "discount": 69,
-        "checkedAt": "2026-12-22T13:49:43-03:00",
+        "checkedAt": "2026-12-22T19:00:27-03:00",
         "niche": "beleza"
       },
       {
@@ -2915,7 +2915,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 13,45",
         "originalPrice": "R$ 26,89",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:49:44-03:00",
+        "checkedAt": "2026-12-22T19:00:29-03:00",
         "niche": "beleza"
       },
       {
@@ -2931,15 +2931,15 @@ window.BIGODE_OFFERS = {
         "price": "R$ 29,70",
         "originalPrice": "R$ 45,00",
         "discount": 34,
-        "checkedAt": "2026-12-22T13:49:45-03:00",
+        "checkedAt": "2026-12-22T19:00:30-03:00",
         "niche": "beleza"
       },
       {
         "source": "AliExpress",
         "category": "fitness",
         "title": "Garrafa de Agua Esportiva 560ml sem BPA a Prova de Vazamentos",
-        "price": "R$ 27,89",
-        "originalPrice": "R$ 55,72",
+        "price": "R$ 27,79",
+        "originalPrice": "R$ 55,54",
         "discount": 50,
         "sales": "98% avaliacoes positivas | 21.084 vendidos",
         "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8f38080df33a48e788043acce23d87a1C.jpg",
@@ -2947,7 +2947,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005012978011412"
         },
-        "checkedAt": "2026-12-22T05:56:49-03:00",
+        "checkedAt": "2026-12-22T19:00:31-03:00",
         "niche": "fitness"
       },
       {
@@ -2963,7 +2963,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 12,69",
         "originalPrice": "R$ 25,38",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:50:07-03:00",
+        "checkedAt": "2026-12-22T19:00:33-03:00",
         "niche": "fitness"
       },
       {
@@ -2979,7 +2979,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 45,59",
         "originalPrice": "R$ 94,98",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:50:12-03:00",
+        "checkedAt": "2026-12-22T19:00:35-03:00",
         "niche": "fitness"
       },
       {
@@ -2995,7 +2995,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 71,31",
         "originalPrice": "R$ 145,53",
         "discount": 51,
-        "checkedAt": "2026-12-22T13:50:17-03:00",
+        "checkedAt": "2026-12-22T19:00:37-03:00",
         "niche": "fitness"
       },
       {
@@ -3011,7 +3011,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 12,62",
         "originalPrice": "R$ 26,29",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:50:28-03:00",
+        "checkedAt": "2026-12-22T19:00:38-03:00",
         "niche": "fitness"
       },
       {
@@ -3027,7 +3027,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 40,39",
         "originalPrice": "R$ 80,73",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:50:33-03:00",
+        "checkedAt": "2026-12-22T19:00:39-03:00",
         "niche": "fitness"
       },
       {
@@ -3059,7 +3059,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 22,34",
         "originalPrice": "R$ 44,69",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:50:46-03:00",
+        "checkedAt": "2026-12-22T19:00:42-03:00",
         "niche": "fitness"
       },
       {
@@ -3091,7 +3091,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 10,53",
         "originalPrice": "R$ 24,39",
         "discount": 57,
-        "checkedAt": "2026-12-22T13:50:59-03:00",
+        "checkedAt": "2026-12-22T19:00:48-03:00",
         "niche": "fitness"
       },
       {
@@ -3107,7 +3107,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 18,80",
         "originalPrice": "R$ 37,60",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:51:00-03:00",
+        "checkedAt": "2026-12-22T19:01:00-03:00",
         "niche": "fitness"
       },
       {
@@ -3139,7 +3139,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005008406176499"
         },
-        "checkedAt": "2026-12-22T13:51:22-03:00",
+        "checkedAt": "2026-12-22T19:01:26-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3155,7 +3155,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005006678196106"
         },
-        "checkedAt": "2026-12-22T13:51:27-03:00",
+        "checkedAt": "2026-12-22T19:01:31-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3187,7 +3187,7 @@ window.BIGODE_OFFERS = {
         "ref": {
           "productId": "1005012011141446"
         },
-        "checkedAt": "2026-12-22T13:51:30-03:00",
+        "checkedAt": "2026-12-22T19:01:34-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3219,7 +3219,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 8,50",
         "originalPrice": "R$ 23,62",
         "discount": 64,
-        "checkedAt": "2026-12-22T13:51:37-03:00",
+        "checkedAt": "2026-12-22T19:02:00-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3235,7 +3235,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 17,13",
         "originalPrice": "R$ 34,28",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:51:38-03:00",
+        "checkedAt": "2026-12-22T19:02:01-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3251,7 +3251,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 126,59",
         "originalPrice": "R$ 253,18",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:51:43-03:00",
+        "checkedAt": "2026-12-22T19:02:06-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3267,7 +3267,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 496,70",
         "originalPrice": "R$ 1.034,79",
         "discount": 52,
-        "checkedAt": "2026-12-22T13:51:44-03:00",
+        "checkedAt": "2026-12-22T19:02:07-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3283,7 +3283,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 122,59",
         "originalPrice": "R$ 244,87",
         "discount": 50,
-        "checkedAt": "2026-12-22T13:51:46-03:00",
+        "checkedAt": "2026-12-22T19:02:09-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3299,7 +3299,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 10,79",
         "originalPrice": "R$ 21,20",
         "discount": 49,
-        "checkedAt": "2026-12-22T13:51:47-03:00",
+        "checkedAt": "2026-12-22T19:02:10-03:00",
         "niche": "ferramentas"
       },
       {
@@ -3315,7 +3315,7 @@ window.BIGODE_OFFERS = {
         "price": "R$ 233,96",
         "originalPrice": "R$ 537,41",
         "discount": 56,
-        "checkedAt": "2026-12-22T13:51:49-03:00",
+        "checkedAt": "2026-12-22T19:02:12-03:00",
         "niche": "ferramentas"
       }
     ],
